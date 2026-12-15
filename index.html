@@ -4,13 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Fayaz Ahmed — Full Stack PHP, Laravel &amp; AI Developer | Hyderabad, Pakistan</title>
-    <meta name="description" content="Fayaz Ahmed is a self-taught Full Stack PHP & Laravel Developer from Hyderabad, Pakistan, specializing in Laravel, MySQL, management systems, and e-commerce platforms.">
+    <meta name="description" content="Fayaz Ahmed is a self-taught Full Stack PHP, Laravel & AI Developer from Hyderabad, Pakistan, building management systems, e-commerce platforms and AI-assisted web applications.">
     <meta name="keywords" content="Fayaz Ahmed, Laravel Developer, PHP Developer, Full Stack Developer, Web Developer, Hyderabad Pakistan, MySQL, Bootstrap, AJAX, REST API">
     <meta name="author" content="Fayaz Ahmed">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Fayaz Ahmed — Full Stack PHP, Laravel & AI Developer">
-    <meta property="og:description" content="Self-taught Full Stack Web Developer specializing in PHP, Laravel, MySQL, and modern frontend technologies.">
+    <meta property="og:description" content="Self-taught Full Stack Web Developer specializing in PHP, Laravel, MySQL, and AI-assisted web applications.">
+    <meta property="og:url" content="https://fayazahmedsaand123.github.io/portfolio/">
+    <meta property="og:image" content="https://fayazahmedsaand123.github.io/portfolio/assets/images/profile.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#060c18">
+    <link rel="canonical" href="https://fayazahmedsaand123.github.io/portfolio/">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233b82f6'/><text x='50%' y='50%' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='13' fill='white'>FA</text></svg>">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -914,7 +919,8 @@ h1, h2, h3, h4 {
     z-index: 2;
 }
 
-.project-card:hover .project-overlay {
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay {
     opacity: 1;
 }
 
@@ -1028,6 +1034,7 @@ h1, h2, h3, h4 {
     z-index: 1;
 }
 
+.project-image { cursor: pointer; }
 .project-img-poster { object-position: center 48%; }
 .project-img-shot   { object-position: center top; }
 
@@ -1698,6 +1705,7 @@ a.contact-info-value:hover { color: var(--accent); }
     html { scroll-behavior: auto; }
 }
     </style>
+    <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
 </head>
 <body>
 
@@ -3044,8 +3052,16 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
+    document.querySelectorAll('.project-image').forEach(function (box) {
+        box.addEventListener('click', function (e) {
+            if (e.target.closest('a, button')) return;
+            var btn = box.querySelector('[data-preview]');
+            if (btn) btn.click();
+        });
+    });
+
     modalEl.addEventListener('hidden.bs.modal', function () {
-        imgEl.src = '';
+        imgEl.removeAttribute('src');
     });
 });
 </script>
