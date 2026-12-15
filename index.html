@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fayaz Ahmed — Full Stack PHP &amp; Laravel Developer | Hyderabad, Pakistan</title>
+    <title>Fayaz Ahmed — Full Stack PHP, Laravel &amp; AI Developer | Hyderabad, Pakistan</title>
     <meta name="description" content="Fayaz Ahmed is a self-taught Full Stack PHP & Laravel Developer from Hyderabad, Pakistan, specializing in Laravel, MySQL, management systems, and e-commerce platforms.">
     <meta name="keywords" content="Fayaz Ahmed, Laravel Developer, PHP Developer, Full Stack Developer, Web Developer, Hyderabad Pakistan, MySQL, Bootstrap, AJAX, REST API">
     <meta name="author" content="Fayaz Ahmed">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Fayaz Ahmed — Full Stack PHP & Laravel Developer">
+    <meta property="og:title" content="Fayaz Ahmed — Full Stack PHP, Laravel & AI Developer">
     <meta property="og:description" content="Self-taught Full Stack Web Developer specializing in PHP, Laravel, MySQL, and modern frontend technologies.">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233b82f6'/><text x='50%' y='50%' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='13' fill='white'>FA</text></svg>">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -18,12 +18,8 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <style>
-/* ============================================================
-   FAYAZ AHMED — PORTFOLIO STYLESHEET
-   Full Stack PHP & Laravel Developer
-   ============================================================ */
+/* ===== FAYAZ AHMED — PORTFOLIO STYLESHEET ===== */
 
-/* ===== CSS VARIABLES — DARK THEME (DEFAULT) ===== */
 :root {
     --bg-primary:     #060c18;
     --bg-secondary:   #0b1427;
@@ -56,7 +52,6 @@
     --transition-s: 0.4s ease;
 }
 
-/* ===== LIGHT THEME ===== */
 [data-theme="light"] {
     --bg-primary:     #f8fafc;
     --bg-secondary:   #f1f5f9;
@@ -79,7 +74,6 @@
     --shadow-hover:   0 10px 40px rgba(0, 0, 0, 0.12);
 }
 
-/* ===== RESET & BASE ===== */
 *,
 *::before,
 *::after {
@@ -120,14 +114,12 @@ ul {
     margin: 0;
 }
 
-/* ===== TYPOGRAPHY ===== */
 h1, h2, h3, h4 {
     font-family: var(--font-heading);
     line-height: 1.2;
     letter-spacing: -0.02em;
 }
 
-/* ===== SHARED SECTION STYLES ===== */
 .section-padding {
     padding: var(--section-py) 0;
 }
@@ -156,7 +148,6 @@ h1, h2, h3, h4 {
     line-height: 1.65;
 }
 
-/* ===== SCROLL REVEAL ===== */
 [data-reveal] {
     opacity: 0;
     transform: translateY(26px);
@@ -183,7 +174,6 @@ h1, h2, h3, h4 {
     box-shadow: 0 4px 32px rgba(0, 0, 0, 0.18);
 }
 
-/* Logo */
 .logo {
     display: flex;
     align-items: center;
@@ -218,7 +208,6 @@ h1, h2, h3, h4 {
     font-size: 0.98rem;
 }
 
-/* Nav links */
 .navbar .nav-link {
     color: var(--text-secondary) !important;
     font-weight: 500;
@@ -234,7 +223,6 @@ h1, h2, h3, h4 {
     background: var(--accent-dim);
 }
 
-/* Theme toggle button */
 .theme-toggle {
     width: 38px;
     height: 38px;
@@ -257,7 +245,6 @@ h1, h2, h3, h4 {
     background: var(--accent-dim);
 }
 
-/* Hamburger */
 .navbar-toggler {
     border: 1px solid var(--border) !important;
     border-radius: var(--radius-sm) !important;
@@ -289,7 +276,6 @@ h1, h2, h3, h4 {
     padding-top: 78px;
 }
 
-/* Grid background */
 .hero-bg-grid {
     position: absolute;
     inset: 0;
@@ -313,7 +299,6 @@ h1, h2, h3, h4 {
     z-index: 1;
 }
 
-/* Badge */
 .hero-badge {
     display: inline-flex;
     align-items: center;
@@ -327,7 +312,6 @@ h1, h2, h3, h4 {
     font-weight: 500;
 }
 
-/* Heading */
 .hero-heading {
     font-size: clamp(2.5rem, 6vw, 4rem);
     font-weight: 700;
@@ -343,7 +327,6 @@ h1, h2, h3, h4 {
     background-clip: text;
 }
 
-/* Typing */
 .hero-title {
     font-family: var(--font-heading);
     font-size: clamp(1.05rem, 2.5vw, 1.35rem);
@@ -382,7 +365,6 @@ h1, h2, h3, h4 {
     line-height: 1.8;
 }
 
-/* Buttons */
 .hero-buttons {
     display: flex;
     flex-wrap: wrap;
@@ -434,7 +416,6 @@ h1, h2, h3, h4 {
     transform: translateY(-2px);
 }
 
-/* Social links */
 .hero-socials {
     display: flex;
     gap: 10px;
@@ -460,7 +441,6 @@ h1, h2, h3, h4 {
     transform: translateY(-3px);
 }
 
-/* Scroll indicator */
 .scroll-indicator {
     position: absolute;
     bottom: 32px;
@@ -532,7 +512,6 @@ h1, h2, h3, h4 {
 
 .code-line { white-space: pre; }
 
-/* Syntax colors */
 .kw   { color: #ff7b72; }
 .ns   { color: #d2a8ff; }
 .cls  { color: #79c0ff; }
@@ -541,7 +520,6 @@ h1, h2, h3, h4 {
 .str  { color: #a5d6ff; }
 .fnname { color: #d2a8ff; }
 
-/* Floating badges */
 .floating-badge {
     position: absolute;
     background: var(--bg-card);
@@ -632,7 +610,6 @@ h1, h2, h3, h4 {
     50%       { opacity: 0.1; transform: scale(1.09); }
 }
 
-/* Profile Photo */
 .profile-photo {
     width: 100px;
     height: 100px;
@@ -717,7 +694,6 @@ h1, h2, h3, h4 {
     50%       { box-shadow: 0 0 0 7px rgba(34, 197, 94, 0); }
 }
 
-/* About text */
 .about-para {
     color: var(--text-secondary);
     margin-bottom: 16px;
@@ -865,7 +841,6 @@ h1, h2, h3, h4 {
     color: #fff;
 }
 
-/* Project Card */
 .project-card {
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -885,7 +860,6 @@ h1, h2, h3, h4 {
     border-color: var(--accent-glow);
 }
 
-/* Project image area */
 .project-image {
     position: relative;
     height: 185px;
@@ -914,7 +888,6 @@ h1, h2, h3, h4 {
     color: rgba(255, 255, 255, 0.28);
 }
 
-/* Featured badge (always visible) */
 .project-featured-badge {
     position: absolute;
     top: 12px;
@@ -929,7 +902,6 @@ h1, h2, h3, h4 {
     z-index: 3;
 }
 
-/* Overlay (shows on hover) */
 .project-overlay {
     position: absolute;
     inset: 0;
@@ -972,7 +944,6 @@ h1, h2, h3, h4 {
     border-color: var(--accent);
 }
 
-/* Project body */
 .project-body {
     padding: 24px;
 }
@@ -1039,7 +1010,6 @@ h1, h2, h3, h4 {
     font-size: 0.8rem;
 }
 
-/* Filter: hidden state */
 .project-hidden {
     display: none !important;
 }
@@ -1409,7 +1379,6 @@ a.contact-info-value:hover { color: var(--accent); }
     background: var(--accent-dim);
 }
 
-/* Contact form card */
 .contact-form-card {
     background: var(--bg-card);
     border: 1px solid var(--border);
@@ -1655,7 +1624,6 @@ a.contact-info-value:hover { color: var(--accent); }
     .timeline-track { left: 30px; right: 30px; }
 }
 
-/* ===== REDUCED MOTION ===== */
 @media (prefers-reduced-motion: reduce) {
     *,
     *::before,
@@ -1676,9 +1644,7 @@ a.contact-info-value:hover { color: var(--accent); }
 </head>
 <body>
 
-<!-- ================================================================
-     NAVBAR
-================================================================ -->
+<!-- ===== NAVBAR ===== -->
 <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" role="navigation" aria-label="Main navigation">
     <div class="container">
         <a class="navbar-brand logo" href="#hero" aria-label="Fayaz Ahmed — Home">
@@ -1714,16 +1680,13 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </nav>
 
-<!-- ================================================================
-     HERO
-================================================================ -->
+<!-- ===== HERO ===== -->
 <section class="hero-section" id="hero" aria-label="Introduction">
     <div class="hero-bg-grid" aria-hidden="true"></div>
 
     <div class="container">
         <div class="row align-items-center min-vh-100 py-5">
 
-            <!-- Left: Text Content -->
             <div class="col-lg-6 hero-content" data-reveal>
                 <div class="hero-badge mb-4">
                     <i class="bi bi-geo-alt-fill" aria-hidden="true"></i>
@@ -1743,8 +1706,8 @@ a.contact-info-value:hover { color: var(--accent); }
                 </div>
 
                 <p class="hero-desc mb-5">
-                    I build modern, scalable, and database-driven web applications using
-                    PHP, Laravel, MySQL, and modern frontend technologies.
+                    I build modern, database-driven web applications using
+                    PHP, Laravel, MySQL, modern frontend technologies, and AI-assisted development tools.
                 </p>
 
                 <div class="hero-buttons mb-5">
@@ -1760,11 +1723,8 @@ a.contact-info-value:hover { color: var(--accent); }
                     <a href="https://github.com/fayazahmedsaand123" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Fayaz Ahmed on GitHub">
                         <i class="bi bi-github" aria-hidden="true"></i>
                     </a>
-                    <a href="https://www.fiverr.com/fayazahmed13" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Fayaz Ahmed on Fiverr">
+                    <a href="https://www.fiverr.com/laracodedev" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Fayaz Ahmed on Fiverr">
                         <i class="bi bi-briefcase-fill" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://www.upwork.com/freelancers/~014a51348826db402e" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Fayaz Ahmed on Upwork">
-                        <i class="bi bi-person-workspace" aria-hidden="true"></i>
                     </a>
                     <a href="https://www.freelancer.com/u/fayazahmeds9" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Fayaz Ahmed on Freelancer">
                         <i class="bi bi-laptop-fill" aria-hidden="true"></i>
@@ -1772,7 +1732,6 @@ a.contact-info-value:hover { color: var(--accent); }
                 </div>
             </div>
 
-            <!-- Right: Code Visual -->
             <div class="col-lg-6 d-none d-lg-flex justify-content-center align-items-center" aria-hidden="true">
                 <div class="code-visual">
                     <div class="code-window">
@@ -1804,7 +1763,6 @@ a.contact-info-value:hover { color: var(--accent); }
 <div class="code-line">}</div>
                         </div>
                     </div>
-                    <!-- Floating badges -->
                     <div class="floating-badge badge-laravel">
                         <i class="bi bi-box-fill"></i> Laravel 12
                     </div>
@@ -1825,9 +1783,7 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </section>
 
-<!-- ================================================================
-     ABOUT
-================================================================ -->
+<!-- ===== ABOUT ===== -->
 <section class="section-padding" id="about" aria-label="About Me">
     <div class="container">
         <div class="section-header" data-reveal>
@@ -1837,19 +1793,19 @@ a.contact-info-value:hover { color: var(--accent); }
 
         <div class="row align-items-center g-5">
 
-            <!-- Left: Card -->
             <div class="col-lg-4" data-reveal>
                 <div class="about-card">
                     <div class="about-avatar">
-                        <img src="assets/images/profile.jpg" alt="Fayaz Ahmed — Full Stack PHP & Laravel Developer" class="profile-photo">
+                        <img src="assets/images/profile.jpg" alt="Fayaz Ahmed" class="profile-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                        <div class="avatar-letters" style="display:none;" aria-hidden="true">FA</div>
                         <div class="avatar-ring" aria-hidden="true"></div>
                     </div>
                     <h3 class="about-name mt-3">Fayaz Ahmed</h3>
-                    <p class="about-role-label">Full Stack PHP &amp; Laravel Developer</p>
+                    <p class="about-role-label">Full Stack PHP, Laravel &amp; AI Developer</p>
 
                     <div class="about-stats">
                         <div class="stat-item">
-                            <span class="stat-number">8+</span>
+                            <span class="stat-number">8</span>
                             <span class="stat-label">Projects Built</span>
                         </div>
                         <div class="stat-divider" aria-hidden="true"></div>
@@ -1871,13 +1827,16 @@ a.contact-info-value:hover { color: var(--accent); }
                 </div>
             </div>
 
-            <!-- Right: Text -->
             <div class="col-lg-8" data-reveal>
                 <div class="about-text">
                     <p class="about-para">
                         I am a self-taught Full Stack Web Developer specializing in PHP and Laravel.
                         I have practical experience developing management systems, e-commerce applications,
                         dashboards, and database-driven web applications.
+                    </p>
+                    <p class="about-para">
+                        I use AI coding tools such as Claude, Gemini, OpenCode and ChatGPT to build faster.
+                        I review, test and customise every project, and I keep studying the code so I can explain and maintain it.
                     </p>
                     <p class="about-para">
                         I enjoy solving problems, learning new technologies, and building professional
@@ -1915,6 +1874,14 @@ a.contact-info-value:hover { color: var(--accent); }
                             <i class="bi bi-git" aria-hidden="true"></i>
                             Git &amp; GitHub Version Control
                         </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-stars" aria-hidden="true"></i>
+                            AI-Assisted Development
+                        </div>
+                        <div class="highlight-item">
+                            <i class="bi bi-chat-dots-fill" aria-hidden="true"></i>
+                            OpenAI API &amp; AI Chatbots
+                        </div>
                     </div>
                 </div>
             </div>
@@ -1923,14 +1890,12 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </section>
 
-<!-- ================================================================
-     SKILLS
-================================================================ -->
+<!-- ===== SKILLS ===== -->
 <section class="section-padding bg-alt" id="skills" aria-label="Technical Skills">
     <div class="container">
         <div class="section-header" data-reveal>
             <h2 class="section-title">Technical Skills</h2>
-            <p class="section-subtitle">Technologies I work with professionally</p>
+            <p class="section-subtitle">Technologies and tools I work with</p>
         </div>
 
         <div class="row g-4">
@@ -2010,12 +1975,29 @@ a.contact-info-value:hover { color: var(--accent); }
             <div class="col-sm-6 col-lg-4" data-reveal>
                 <div class="skill-category-card">
                     <div class="skill-cat-header">
+                        <div class="skill-cat-icon"><i class="bi bi-stars" aria-hidden="true"></i></div>
+                        <h3 class="skill-cat-title">AI-Assisted Development</h3>
+                    </div>
+                    <div class="skill-tags">
+                        <span class="skill-tag skill-tag-accent"><i class="bi bi-robot" aria-hidden="true"></i> Claude</span>
+                        <span class="skill-tag"><i class="bi bi-stars" aria-hidden="true"></i> Gemini</span>
+                        <span class="skill-tag"><i class="bi bi-terminal-fill" aria-hidden="true"></i> OpenCode</span>
+                        <span class="skill-tag"><i class="bi bi-meta" aria-hidden="true"></i> Meta AI</span>
+                        <span class="skill-tag"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i> ChatGPT</span>
+                        <span class="skill-tag"><i class="bi bi-cpu-fill" aria-hidden="true"></i> OpenAI API</span>
+                        <span class="skill-tag"><i class="bi bi-chat-square-text-fill" aria-hidden="true"></i> AI Chatbots</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-sm-6 col-lg-4" data-reveal>
+                <div class="skill-category-card">
+                    <div class="skill-cat-header">
                         <div class="skill-cat-icon"><i class="bi bi-globe2" aria-hidden="true"></i></div>
                         <h3 class="skill-cat-title">Freelance Platforms</h3>
                     </div>
                     <div class="skill-tags">
                         <span class="skill-tag"><i class="bi bi-briefcase-fill" aria-hidden="true"></i> Fiverr</span>
-                        <span class="skill-tag"><i class="bi bi-person-workspace" aria-hidden="true"></i> Upwork</span>
                         <span class="skill-tag"><i class="bi bi-laptop-fill" aria-hidden="true"></i> Freelancer.com</span>
                     </div>
                 </div>
@@ -2025,17 +2007,14 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </section>
 
-<!-- ================================================================
-     PROJECTS
-================================================================ -->
+<!-- ===== PROJECTS ===== -->
 <section class="section-padding" id="projects" aria-label="Featured Projects">
     <div class="container">
         <div class="section-header" data-reveal>
             <h2 class="section-title">Featured Projects</h2>
-            <p class="section-subtitle">Real-world web applications I have built</p>
+            <p class="section-subtitle">Web applications built with AI-assisted coding tools. I review, test and customise every project.</p>
         </div>
 
-        <!-- Filter Buttons -->
         <div class="project-filters mb-5" data-reveal role="group" aria-label="Filter projects by technology">
             <button class="filter-btn active" data-filter="all">All Projects</button>
             <button class="filter-btn" data-filter="laravel">Laravel</button>
@@ -2056,9 +2035,6 @@ a.contact-info-value:hover { color: var(--accent); }
                             <div class="project-links-overlay">
                                 <a href="https://github.com/fayazahmedsaand123/school-management-system-with-laravel-12" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="School Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
-                                </a>
-                                <a href="#" class="proj-link-btn" aria-label="School Management System live demo">
-                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Demo
                                 </a>
                             </div>
                         </div>
@@ -2094,9 +2070,6 @@ a.contact-info-value:hover { color: var(--accent); }
                                 <a href="https://github.com/fayazahmedsaand123/attendance-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Attendance Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
-                                <a href="#" class="proj-link-btn" aria-label="Attendance Management System live demo">
-                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Demo
-                                </a>
                             </div>
                         </div>
                         <div class="project-visual">
@@ -2127,11 +2100,8 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-3">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
-                                <a href="#" class="proj-link-btn" aria-label="ShopZone on GitHub">
+                                <a href="https://github.com/fayazahmedsaand123/shopzone-ecommerce" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="ShopZone on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
-                                </a>
-                                <a href="#" class="proj-link-btn" aria-label="ShopZone live demo">
-                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Demo
                                 </a>
                             </div>
                         </div>
@@ -2204,9 +2174,6 @@ a.contact-info-value:hover { color: var(--accent); }
                                 <a href="https://github.com/fayazahmedsaand123/admin-dashboard" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Admin Dashboard on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
-                                <a href="#" class="proj-link-btn" aria-label="Admin Dashboard live demo">
-                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Demo
-                                </a>
                             </div>
                         </div>
                         <div class="project-visual">
@@ -2239,9 +2206,6 @@ a.contact-info-value:hover { color: var(--accent); }
                             <div class="project-links-overlay">
                                 <a href="https://github.com/fayazahmedsaand123/hospital-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Hospital Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
-                                </a>
-                                <a href="#" class="proj-link-btn" aria-label="Hospital Management System live demo">
-                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Demo
                                 </a>
                             </div>
                         </div>
@@ -2276,9 +2240,6 @@ a.contact-info-value:hover { color: var(--accent); }
                                 <a href="https://github.com/fayazahmedsaand123/hostel-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Hostel Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
-                                <a href="#" class="proj-link-btn" aria-label="Hostel Management System live demo">
-                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Demo
-                                </a>
                             </div>
                         </div>
                         <div class="project-visual">
@@ -2312,9 +2273,6 @@ a.contact-info-value:hover { color: var(--accent); }
                                 <a href="https://github.com/fayazahmedsaand123/library-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Library Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
-                                <a href="#" class="proj-link-btn" aria-label="Library Management System live demo">
-                                    <i class="bi bi-box-arrow-up-right" aria-hidden="true"></i> Demo
-                                </a>
                             </div>
                         </div>
                         <div class="project-visual">
@@ -2338,13 +2296,11 @@ a.contact-info-value:hover { color: var(--accent); }
                 </article>
             </div>
 
-        </div><!-- /row -->
+        </div>
     </div>
 </section>
 
-<!-- ================================================================
-     EXPERIENCE
-================================================================ -->
+<!-- ===== EXPERIENCE ===== -->
 <section class="section-padding bg-alt" id="experience" aria-label="Professional Experience">
     <div class="container">
         <div class="section-header" data-reveal>
@@ -2360,7 +2316,7 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="exp-content">
                         <h3 class="exp-title">Full Stack Web Development</h3>
                         <p class="exp-period">2024 — Present</p>
-                        <p class="exp-desc">Independent development of full-stack web applications using PHP and Laravel — including management systems, e-commerce platforms, REST APIs, and dashboards from planning through to deployment.</p>
+                        <p class="exp-desc">Independent development of full-stack web applications using PHP and Laravel — including management systems, e-commerce platforms, REST APIs, and dashboards, built with AI-assisted coding tools and reviewed and tested by me.</p>
                     </div>
                 </div>
             </div>
@@ -2371,7 +2327,7 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="exp-content">
                         <h3 class="exp-title">Database Design &amp; Management</h3>
                         <p class="exp-period">2025 — Present</p>
-                        <p class="exp-desc">Designing normalized relational databases with MySQL, implementing Eloquent ORM relationships, and building efficient query structures for real-world production applications.</p>
+                        <p class="exp-desc">Designing relational databases with MySQL and Eloquent ORM relationships for management systems and e-commerce projects, and studying indexing, eager loading, and query optimization.</p>
                     </div>
                 </div>
             </div>
@@ -2381,8 +2337,8 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="exp-icon" aria-hidden="true"><i class="bi bi-laptop-fill"></i></div>
                     <div class="exp-content">
                         <h3 class="exp-title">Freelance Development</h3>
-                        <p class="exp-period">2025 — Present</p>
-                        <p class="exp-desc">Offering professional web development services on Fiverr, Upwork, and Freelancer.com, building client projects with clean code, clear written communication, and timely delivery.</p>
+                        <p class="exp-period">Present</p>
+                        <p class="exp-desc">Active on Fiverr and Freelancer.com, building my profile and looking for my first clients.</p>
                     </div>
                 </div>
             </div>
@@ -2402,9 +2358,7 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </section>
 
-<!-- ================================================================
-     CERTIFICATIONS
-================================================================ -->
+<!-- ===== CERTIFICATIONS ===== -->
 <section class="section-padding" id="certifications" aria-label="Certifications">
     <div class="container">
         <div class="section-header" data-reveal>
@@ -2452,13 +2406,10 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </section>
 
-<!-- ================================================================
-     EDUCATION + LEARNING JOURNEY
-================================================================ -->
+<!-- ===== EDUCATION + LEARNING JOURNEY ===== -->
 <section class="section-padding bg-alt" id="education" aria-label="Education and Learning Journey">
     <div class="container">
 
-        <!-- Education -->
         <div class="section-header" data-reveal>
             <h2 class="section-title">Education</h2>
             <p class="section-subtitle">My academic background</p>
@@ -2497,7 +2448,6 @@ a.contact-info-value:hover { color: var(--accent); }
 
         </div>
 
-        <!-- Learning Journey -->
         <div class="section-header mt-5 pt-3" data-reveal>
             <h2 class="section-title">Learning Journey</h2>
             <p class="section-subtitle">My self-taught development path</p>
@@ -2553,9 +2503,7 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </section>
 
-<!-- ================================================================
-     CONTACT
-================================================================ -->
+<!-- ===== CONTACT ===== -->
 <section class="section-padding" id="contact" aria-label="Contact">
     <div class="container">
         <div class="section-header" data-reveal>
@@ -2565,7 +2513,6 @@ a.contact-info-value:hover { color: var(--accent); }
 
         <div class="row g-5">
 
-            <!-- Contact Info -->
             <div class="col-lg-4" data-reveal>
                 <div class="contact-info">
                     <div class="contact-info-item">
@@ -2573,13 +2520,6 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div>
                             <span class="contact-info-label">Email</span>
                             <a href="mailto:Fayazahmedsaand93@gmail.com" class="contact-info-value">Fayazahmedsaand93@gmail.com</a>
-                        </div>
-                    </div>
-                    <div class="contact-info-item">
-                        <div class="contact-info-icon" aria-hidden="true"><i class="bi bi-telephone-fill"></i></div>
-                        <div>
-                            <span class="contact-info-label">Phone</span>
-                            <span class="contact-info-value">03292073348</span>
                         </div>
                     </div>
                     <div class="contact-info-item">
@@ -2595,11 +2535,8 @@ a.contact-info-value:hover { color: var(--accent); }
                     <a href="https://github.com/fayazahmedsaand123" class="contact-social-btn" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
                         <i class="bi bi-github" aria-hidden="true"></i>
                     </a>
-                    <a href="https://www.fiverr.com/fayazahmed13" class="contact-social-btn" target="_blank" rel="noopener noreferrer" aria-label="Fiverr">
+                    <a href="https://www.fiverr.com/laracodedev" class="contact-social-btn" target="_blank" rel="noopener noreferrer" aria-label="Fiverr">
                         <i class="bi bi-briefcase-fill" aria-hidden="true"></i>
-                    </a>
-                    <a href="https://www.upwork.com/freelancers/~014a51348826db402e" class="contact-social-btn" target="_blank" rel="noopener noreferrer" aria-label="Upwork">
-                        <i class="bi bi-person-workspace" aria-hidden="true"></i>
                     </a>
                     <a href="https://www.freelancer.com/u/fayazahmeds9" class="contact-social-btn" target="_blank" rel="noopener noreferrer" aria-label="Freelancer">
                         <i class="bi bi-laptop-fill" aria-hidden="true"></i>
@@ -2607,12 +2544,11 @@ a.contact-info-value:hover { color: var(--accent); }
                 </div>
             </div>
 
-            <!-- Contact Form -->
             <div class="col-lg-8" data-reveal>
                 <div class="contact-form-card">
                     <p class="form-note mb-4" role="note">
                         <i class="bi bi-info-circle-fill me-2" aria-hidden="true"></i>
-                        This form requires a backend email service (such as Formspree, Mailgun, or Laravel Mail) for actual message delivery. Contact me directly at the email above.
+                        Fill in this form and your email app will open with the message ready to send. You can also email me directly at the address on the left.
                     </p>
 
                     <div id="contactForm">
@@ -2638,12 +2574,12 @@ a.contact-info-value:hover { color: var(--accent); }
                                 <div class="field-error" id="messageError" role="alert" aria-live="polite"></div>
                             </div>
                             <div class="col-12">
-                                <button class="btn btn-primary-custom w-100" id="sendBtn" onclick="submitContactForm()">
+                                <button type="button" class="btn btn-primary-custom w-100" id="sendBtn" onclick="submitContactForm()">
                                     <i class="bi bi-send-fill me-2" aria-hidden="true"></i>Send Message
                                 </button>
                                 <div id="formSuccess" class="form-success-msg d-none" role="status" aria-live="polite">
                                     <i class="bi bi-check-circle-fill me-2" aria-hidden="true"></i>
-                                    Message validated! Connect a backend email service to enable actual delivery.
+                                    Your email app should now open with the message ready to send.
                                 </div>
                             </div>
                         </div>
@@ -2655,9 +2591,7 @@ a.contact-info-value:hover { color: var(--accent); }
     </div>
 </section>
 
-<!-- ================================================================
-     FOOTER
-================================================================ -->
+<!-- ===== FOOTER ===== -->
 <footer class="footer" role="contentinfo">
     <div class="container">
         <div class="row align-items-center gy-3">
@@ -2667,7 +2601,7 @@ a.contact-info-value:hover { color: var(--accent); }
                     <span class="logo-initials logo-sm" aria-hidden="true">FA</span>
                     <div class="footer-brand-text">
                         <strong>Fayaz Ahmed</strong>
-                        <small>Full Stack PHP &amp; Laravel Developer</small>
+                        <small>Full Stack PHP, Laravel &amp; AI Developer</small>
                     </div>
                 </div>
             </div>
@@ -2684,8 +2618,7 @@ a.contact-info-value:hover { color: var(--accent); }
             <div class="col-md-4">
                 <div class="footer-socials">
                     <a href="https://github.com/fayazahmedsaand123" class="footer-social" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="bi bi-github" aria-hidden="true"></i></a>
-                    <a href="https://www.fiverr.com/fayazahmed13" class="footer-social" target="_blank" rel="noopener noreferrer" aria-label="Fiverr"><i class="bi bi-briefcase-fill" aria-hidden="true"></i></a>
-                    <a href="https://www.upwork.com/freelancers/~014a51348826db402e" class="footer-social" target="_blank" rel="noopener noreferrer" aria-label="Upwork"><i class="bi bi-person-workspace" aria-hidden="true"></i></a>
+                    <a href="https://www.fiverr.com/laracodedev" class="footer-social" target="_blank" rel="noopener noreferrer" aria-label="Fiverr"><i class="bi bi-briefcase-fill" aria-hidden="true"></i></a>
                     <a href="https://www.freelancer.com/u/fayazahmeds9" class="footer-social" target="_blank" rel="noopener noreferrer" aria-label="Freelancer"><i class="bi bi-laptop-fill" aria-hidden="true"></i></a>
                 </div>
             </div>
@@ -2693,43 +2626,32 @@ a.contact-info-value:hover { color: var(--accent); }
         </div>
 
         <div class="footer-bottom">
-            <p>© <span id="copyrightYear"></span> Fayaz Ahmed. Built with PHP &amp; Laravel expertise.</p>
+            <p>© <span id="copyrightYear"></span> Fayaz Ahmed. Built with PHP &amp; Laravel.</p>
         </div>
     </div>
 </footer>
 
-<!-- Back to Top -->
 <button class="back-to-top" id="backToTop" aria-label="Back to top">
     <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
 </button>
 
-<!-- Bootstrap JS Bundle -->
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script>
-/* ============================================================
-   FAYAZ AHMED — PORTFOLIO JAVASCRIPT
-   Full Stack PHP & Laravel Developer
-   ============================================================ */
-
 document.addEventListener('DOMContentLoaded', function () {
 
-    /* ============================================================
-       1. DYNAMIC COPYRIGHT YEAR
-    ============================================================ */
+    /* 1. Copyright year */
     var yearEl = document.getElementById('copyrightYear');
     if (yearEl) {
         yearEl.textContent = new Date().getFullYear();
     }
 
-    /* ============================================================
-       2. THEME TOGGLE (Dark / Light)
-    ============================================================ */
+    /* 2. Theme toggle (dark / light) */
     var themeToggle = document.getElementById('themeToggle');
     var themeIcon   = document.getElementById('themeIcon');
     var htmlEl      = document.documentElement;
 
-    // Load saved theme or default to dark
-    var savedTheme = localStorage.getItem('fa-portfolio-theme') || 'dark';
+    var savedTheme = 'dark';
+    try { savedTheme = localStorage.getItem('fa-portfolio-theme') || 'dark'; } catch (e) {}
     htmlEl.setAttribute('data-theme', savedTheme);
     updateThemeIcon(savedTheme);
 
@@ -2738,7 +2660,7 @@ document.addEventListener('DOMContentLoaded', function () {
             var current = htmlEl.getAttribute('data-theme');
             var next    = current === 'dark' ? 'light' : 'dark';
             htmlEl.setAttribute('data-theme', next);
-            localStorage.setItem('fa-portfolio-theme', next);
+            try { localStorage.setItem('fa-portfolio-theme', next); } catch (e) {}
             updateThemeIcon(next);
         });
     }
@@ -2750,9 +2672,7 @@ document.addEventListener('DOMContentLoaded', function () {
             : 'bi bi-sun-fill';
     }
 
-    /* ============================================================
-       3. NAVBAR — CLOSE MOBILE MENU ON LINK CLICK
-    ============================================================ */
+    /* 3. Close mobile menu on link click */
     var navLinks    = document.querySelectorAll('.navbar .nav-link');
     var navCollapse = document.getElementById('navbarNav');
 
@@ -2765,9 +2685,7 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-    /* ============================================================
-       4. NAVBAR — SHADOW ON SCROLL
-    ============================================================ */
+    /* 4. Navbar shadow on scroll */
     var mainNav = document.getElementById('mainNav');
 
     function handleNavScroll() {
@@ -2782,9 +2700,7 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', handleNavScroll, { passive: true });
     handleNavScroll();
 
-    /* ============================================================
-       5. ACTIVE NAV LINK ON SCROLL
-    ============================================================ */
+    /* 5. Active nav link on scroll */
     var sections = document.querySelectorAll('section[id]');
 
     function updateActiveNav() {
@@ -2808,9 +2724,7 @@ document.addEventListener('DOMContentLoaded', function () {
     window.addEventListener('scroll', updateActiveNav, { passive: true });
     updateActiveNav();
 
-    /* ============================================================
-       6. BACK TO TOP BUTTON
-    ============================================================ */
+    /* 6. Back to top */
     var backToTop = document.getElementById('backToTop');
 
     window.addEventListener('scroll', function () {
@@ -2828,21 +2742,16 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     }
 
-    /* ============================================================
-       7. TYPING ANIMATION
-    ============================================================ */
+    /* 7. Typing animation */
     var typingEl = document.getElementById('typingText');
 
     if (typingEl) {
-        var words       = ['PHP Developer', 'Laravel Developer', 'Full Stack Developer', 'Web App Developer'];
-        var wordIndex   = 0;
-        var charIndex   = 0;
-        var isDeleting  = false;
-        var typingPause = false;
+        var words      = ['PHP Developer', 'Laravel Developer', 'AI-Assisted Developer', 'Web App Developer'];
+        var wordIndex  = 0;
+        var charIndex  = 0;
+        var isDeleting = false;
 
         function typeNext() {
-            if (typingPause) return;
-
             var currentWord = words[wordIndex];
             var displayText;
 
@@ -2859,11 +2768,9 @@ document.addEventListener('DOMContentLoaded', function () {
             var delay = isDeleting ? 55 : 95;
 
             if (!isDeleting && charIndex === currentWord.length) {
-                // Finished typing — pause then delete
                 delay      = 1800;
                 isDeleting = true;
             } else if (isDeleting && charIndex === 0) {
-                // Finished deleting — move to next word
                 isDeleting = false;
                 wordIndex  = (wordIndex + 1) % words.length;
                 delay      = 380;
@@ -2872,20 +2779,16 @@ document.addEventListener('DOMContentLoaded', function () {
             setTimeout(typeNext, delay);
         }
 
-        // Small initial delay before starting
         setTimeout(typeNext, 600);
     }
 
-    /* ============================================================
-       8. SCROLL REVEAL (IntersectionObserver)
-    ============================================================ */
+    /* 8. Scroll reveal */
     var revealEls = document.querySelectorAll('[data-reveal]');
 
     if ('IntersectionObserver' in window) {
         var revealObserver = new IntersectionObserver(function (entries) {
             entries.forEach(function (entry) {
                 if (entry.isIntersecting) {
-                    // Stagger cards that are siblings in the same row
                     var el     = entry.target;
                     var parent = el.parentElement;
                     var delay  = 0;
@@ -2913,15 +2816,12 @@ document.addEventListener('DOMContentLoaded', function () {
         });
 
     } else {
-        // Fallback: show everything for browsers without IntersectionObserver
         revealEls.forEach(function (el) {
             el.classList.add('revealed');
         });
     }
 
-    /* ============================================================
-       9. PROJECT FILTERING
-    ============================================================ */
+    /* 9. Project filtering */
     var filterBtns   = document.querySelectorAll('.filter-btn');
     var projectItems = document.querySelectorAll('[data-filter-item]');
 
@@ -2929,11 +2829,9 @@ document.addEventListener('DOMContentLoaded', function () {
         btn.addEventListener('click', function () {
             var filter = this.getAttribute('data-filter');
 
-            // Update active button
             filterBtns.forEach(function (b) { b.classList.remove('active'); });
             this.classList.add('active');
 
-            // Show or hide each project
             projectItems.forEach(function (item) {
                 var tags = item.getAttribute('data-tags') || '';
                 if (filter === 'all' || tags.indexOf(filter) !== -1) {
@@ -2945,24 +2843,9 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
-    /* ============================================================
-       10. KEYBOARD ACCESSIBILITY — SKIP FOCUS STYLING
-          (Remove :focus-visible outline only on mouse clicks)
-    ============================================================ */
-    document.body.addEventListener('mousedown', function () {
-        document.body.classList.add('using-mouse');
-    });
-
-    document.body.addEventListener('keydown', function () {
-        document.body.classList.remove('using-mouse');
-    });
-
 });
 
-/* ============================================================
-   11. CONTACT FORM VALIDATION
-   (Global so onclick="submitContactForm()" works)
-============================================================ */
+/* 10. Contact form: validates, then opens the visitor's email app (no backend needed) */
 function submitContactForm() {
     var name    = document.getElementById('contactName');
     var email   = document.getElementById('contactEmail');
@@ -2975,9 +2858,7 @@ function submitContactForm() {
     var messageErr = document.getElementById('messageError');
     var successMsg = document.getElementById('formSuccess');
 
-    // Clear all errors and input-error class
-    var allErrors = [nameErr, emailErr, subjectErr, messageErr];
-    allErrors.forEach(function (el) {
+    [nameErr, emailErr, subjectErr, messageErr].forEach(function (el) {
         if (el) el.textContent = '';
     });
 
@@ -2990,14 +2871,12 @@ function submitContactForm() {
 
     var valid = true;
 
-    // Validate Name
     if (!name || name.value.trim().length < 2) {
-        if (nameErr)  nameErr.textContent  = 'Please enter your name (at least 2 characters).';
-        if (name)     name.classList.add('input-error');
+        if (nameErr) nameErr.textContent = 'Please enter your name (at least 2 characters).';
+        if (name)    name.classList.add('input-error');
         valid = false;
     }
 
-    // Validate Email
     var emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
     if (!email || !emailRegex.test(email.value.trim())) {
         if (emailErr) emailErr.textContent = 'Please enter a valid email address.';
@@ -3005,14 +2884,12 @@ function submitContactForm() {
         valid = false;
     }
 
-    // Validate Subject
     if (!subject || subject.value.trim().length < 3) {
         if (subjectErr) subjectErr.textContent = 'Please enter a subject.';
         if (subject)    subject.classList.add('input-error');
         valid = false;
     }
 
-    // Validate Message
     if (!message || message.value.trim().length < 10) {
         if (messageErr) messageErr.textContent = 'Please write a message (at least 10 characters).';
         if (message)    message.classList.add('input-error');
@@ -3020,21 +2897,22 @@ function submitContactForm() {
     }
 
     if (valid) {
-        // Show success message
-        if (successMsg) {
-            successMsg.classList.remove('d-none');
-        }
-        // Clear all fields
-        allInputs.forEach(function (el) {
-            if (el) el.value = '';
-        });
+        var body = 'Name: ' + name.value.trim() + '\n' +
+                   'Email: ' + email.value.trim() + '\n\n' +
+                   message.value.trim();
 
-        // Auto-hide success after 6 seconds
+        var mailto = 'mailto:Fayazahmedsaand93@gmail.com' +
+                     '?subject=' + encodeURIComponent(subject.value.trim()) +
+                     '&body='    + encodeURIComponent(body);
+
+        window.location.href = mailto;
+
+        if (successMsg) successMsg.classList.remove('d-none');
+
         setTimeout(function () {
             if (successMsg) successMsg.classList.add('d-none');
-        }, 6000);
+        }, 8000);
     } else {
-        // Scroll to first error
         var firstError = document.querySelector('.input-error');
         if (firstError) {
             firstError.scrollIntoView({ behavior: 'smooth', block: 'center' });
