@@ -1014,6 +1014,63 @@ h1, h2, h3, h4 {
     display: none !important;
 }
 
+
+/* ===== PROJECT SCREENSHOTS ===== */
+.project-image { height: 260px; }
+.project-visual { z-index: 0; }
+
+.project-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 1;
+}
+
+.project-img-poster { object-position: center 48%; }
+.project-img-shot   { object-position: center top; }
+
+.demo-note {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.8rem;
+    margin: 0 0 36px;
+}
+
+.preview-modal-content {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    color: var(--text-primary);
+    border-radius: var(--radius);
+}
+
+.preview-modal-content .modal-header {
+    border-bottom: 1px solid var(--border);
+}
+
+.preview-modal-content .modal-title {
+    font-family: var(--font-heading);
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+#previewImg {
+    max-height: 78vh;
+    width: auto;
+    max-width: 100%;
+    margin: 0 auto;
+    border-radius: var(--radius-sm);
+}
+
+[data-theme="dark"] .preview-modal-content .btn-close { filter: invert(1) grayscale(100%) brightness(200%); }
+
+button.proj-link-btn { cursor: pointer; font-family: var(--font-heading); }
+
+@media (max-width: 767.98px) {
+    .project-image { height: 220px; }
+}
+
 /* ===== EXPERIENCE ===== */
 .exp-card {
     background: var(--bg-card);
@@ -2015,7 +2072,7 @@ a.contact-info-value:hover { color: var(--accent); }
             <p class="section-subtitle">Web applications built with AI-assisted coding tools. I review, test and customise every project.</p>
         </div>
 
-        <div class="project-filters mb-5" data-reveal role="group" aria-label="Filter projects by technology">
+        <div class="project-filters mb-3" data-reveal role="group" aria-label="Filter projects by technology">
             <button class="filter-btn active" data-filter="all">All Projects</button>
             <button class="filter-btn" data-filter="laravel">Laravel</button>
             <button class="filter-btn" data-filter="ajax">AJAX</button>
@@ -2023,6 +2080,8 @@ a.contact-info-value:hover { color: var(--accent); }
             <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
             <button class="filter-btn" data-filter="react">React</button>
         </div>
+
+        <p class="demo-note">Screenshots show demo data. Hover a project and click Preview to see the full image.</p>
 
         <div class="row g-4" id="projectGrid">
 
@@ -2033,6 +2092,9 @@ a.contact-info-value:hover { color: var(--accent); }
                         <span class="project-featured-badge">Flagship Project</span>
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/school.jpg" data-title="School Management System" aria-label="Preview School Management System screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/school-management-system-with-laravel-12" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="School Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2041,6 +2103,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-mortarboard-fill project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/school.jpg" alt="School Management System screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2067,6 +2130,9 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-2">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/attendance.jpg" data-title="Attendance Management System" aria-label="Preview Attendance Management System screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/attendance-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Attendance Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2075,6 +2141,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-calendar-check-fill project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/attendance.jpg" alt="Attendance Management System screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2100,6 +2167,9 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-3">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/shopzone.jpg" data-title="ShopZone — E-Commerce Platform" aria-label="Preview ShopZone - E-Commerce Platform screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/shopzone-ecommerce" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="ShopZone on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2108,6 +2178,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-bag-fill project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/shopzone.jpg" alt="ShopZone - E-Commerce Platform screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2133,6 +2204,9 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-4">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/job-portal.jpg" data-title="Job Portal" aria-label="Preview Job Portal screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/job-portal" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Job Portal on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2144,6 +2218,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-briefcase-fill project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/job-portal.jpg" alt="Job Portal screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2171,6 +2246,9 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-5">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/admin-dashboard.jpg" data-title="Admin Dashboard" aria-label="Preview Admin Dashboard screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/admin-dashboard" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Admin Dashboard on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2179,6 +2257,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-speedometer2 project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/admin-dashboard.jpg" alt="Admin Dashboard screenshot" class="project-img project-img-shot" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2204,6 +2283,9 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-6">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/hospital.jpg" data-title="Hospital Management System" aria-label="Preview Hospital Management System screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/hospital-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Hospital Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2212,6 +2294,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-hospital-fill project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/hospital.jpg" alt="Hospital Management System screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2237,6 +2320,9 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-7">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/hostel.jpg" data-title="Hostel Management System" aria-label="Preview Hostel Management System screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/hostel-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Hostel Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2245,6 +2331,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-building-fill project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/hostel.jpg" alt="Hostel Management System screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2270,6 +2357,9 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="project-image proj-img-8">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/projects/library.jpg" data-title="Library Management System" aria-label="Preview Library Management System screenshot">
+                                    <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
+                                </button>
                                 <a href="https://github.com/fayazahmedsaand123/library-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Library Management System on GitHub">
                                     <i class="bi bi-github" aria-hidden="true"></i> GitHub
                                 </a>
@@ -2278,6 +2368,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-book-fill project-icon" aria-hidden="true"></i>
                         </div>
+                        <img src="assets/images/projects/library.jpg" alt="Library Management System screenshot" class="project-img project-img-shot" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
@@ -2635,6 +2726,22 @@ a.contact-info-value:hover { color: var(--accent); }
     <i class="bi bi-arrow-up-short" aria-hidden="true"></i>
 </button>
 
+
+<!-- ===== PROJECT PREVIEW MODAL ===== -->
+<div class="modal fade" id="previewModal" tabindex="-1" aria-labelledby="previewTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content preview-modal-content">
+            <div class="modal-header">
+                <h5 class="modal-title" id="previewTitle">Project Preview</h5>
+                <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+            </div>
+            <div class="modal-body text-center">
+                <img id="previewImg" src="" alt="Project screenshot">
+            </div>
+        </div>
+    </div>
+</div>
+
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 <script>
 document.addEventListener('DOMContentLoaded', function () {
@@ -2920,6 +3027,27 @@ function submitContactForm() {
         }
     }
 }
+</script>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+    var modalEl = document.getElementById('previewModal');
+    var imgEl   = document.getElementById('previewImg');
+    var titleEl = document.getElementById('previewTitle');
+    if (!modalEl || !imgEl || !titleEl) return;
+
+    document.querySelectorAll('[data-preview]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            imgEl.src = btn.getAttribute('data-preview');
+            imgEl.alt = btn.getAttribute('data-title') + ' screenshot';
+            titleEl.textContent = btn.getAttribute('data-title');
+            bootstrap.Modal.getOrCreateInstance(modalEl).show();
+        });
+    });
+
+    modalEl.addEventListener('hidden.bs.modal', function () {
+        imgEl.src = '';
+    });
+});
 </script>
 </body>
 </html>
