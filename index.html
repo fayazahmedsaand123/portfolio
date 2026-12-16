@@ -1078,6 +1078,91 @@ button.proj-link-btn { cursor: pointer; font-family: var(--font-heading); }
     .project-image { height: 220px; }
 }
 
+
+/* ===== HERO PHOTO ===== */
+.hero-photo-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    z-index: 1;
+}
+
+.hero-photo-wrap::before {
+    content: '';
+    position: absolute;
+    inset: 8% -6% -6% 8%;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, var(--accent), #1d4ed8);
+    opacity: 0.28;
+    filter: blur(32px);
+    z-index: -1;
+}
+
+.hero-photo-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(59, 130, 246, 0.12);
+}
+
+.hero-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.hero-photo-initials {
+    position: absolute;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent), #1d4ed8);
+}
+
+.hero-photo-wrap.is-round { max-width: 340px; }
+
+.hero-photo-wrap.is-round .hero-photo-frame {
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 4px solid var(--accent);
+}
+
+.hero-photo-wrap.is-round .hero-photo { object-position: center; }
+
+@media (max-width: 991.98px) {
+    .hero-photo-wrap { max-width: 300px; }
+    .hero-photo-wrap.is-round { max-width: 280px; }
+}
+
+/* ===== EDUCATION LOGO ===== */
+.edu-details { flex: 1; min-width: 0; }
+
+.edu-logo {
+    height: 44px;
+    width: auto;
+    max-width: 130px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: var(--radius-sm);
+    padding: 5px 9px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+@media (max-width: 575.98px) {
+    .edu-card { flex-wrap: wrap; }
+    .edu-logo { height: 36px; margin-left: 60px; }
+}
+
 /* ===== EXPERIENCE ===== */
 .exp-card {
     background: var(--bg-card);
@@ -1706,6 +1791,21 @@ a.contact-info-value:hover { color: var(--accent); }
 }
     </style>
     <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
+    <script>
+    /* Hero photo: try hero.jpg, then profile.jpg (round style), then initials */
+    window.heroPhotoFallback = function (img) {
+        var wrap = document.getElementById('heroPhotoWrap');
+        if (!img.dataset.fallback) {
+            img.dataset.fallback = '1';
+            if (wrap) wrap.classList.add('is-round');
+            img.src = 'assets/images/profile.jpg';
+        } else {
+            img.style.display = 'none';
+            var ini = img.nextElementSibling;
+            if (ini) ini.style.display = 'flex';
+        }
+    };
+    </script>
 </head>
 <body>
 
@@ -1797,44 +1897,19 @@ a.contact-info-value:hover { color: var(--accent); }
                 </div>
             </div>
 
-            <div class="col-lg-6 d-none d-lg-flex justify-content-center align-items-center" aria-hidden="true">
-                <div class="code-visual">
-                    <div class="code-window">
-                        <div class="window-bar">
-                            <span class="window-dot dot-red"></span>
-                            <span class="window-dot dot-yellow"></span>
-                            <span class="window-dot dot-green"></span>
-                            <span class="window-filename">FayazAhmed.php</span>
-                        </div>
-                        <div class="code-content">
-<div class="code-line"><span class="kw">&lt;?php</span></div>
-<div class="code-line"></div>
-<div class="code-line"><span class="kw">namespace</span> <span class="ns">App\Developers</span>;</div>
-<div class="code-line"></div>
-<div class="code-line"><span class="kw">class</span> <span class="cls">FayazAhmed</span> <span class="kw">extends</span> <span class="cls">Developer</span></div>
-<div class="code-line">{</div>
-<div class="code-line">    <span class="prop">public</span> <span class="kw">string</span> <span class="var">$name</span> = <span class="str">'Fayaz Ahmed'</span>;</div>
-<div class="code-line">    <span class="prop">public</span> <span class="kw">string</span> <span class="var">$role</span> = <span class="str">'Full Stack Developer'</span>;</div>
-<div class="code-line">    <span class="prop">public</span> <span class="kw">string</span> <span class="var">$location</span> = <span class="str">'Hyderabad, PK'</span>;</div>
-<div class="code-line"></div>
-<div class="code-line">    <span class="prop">public function</span> <span class="fnname">skills</span>(): <span class="cls">array</span></div>
-<div class="code-line">    {</div>
-<div class="code-line">        <span class="kw">return</span> [</div>
-<div class="code-line">            <span class="str">'Laravel'</span>, <span class="str">'PHP'</span>,</div>
-<div class="code-line">            <span class="str">'MySQL'</span>,  <span class="str">'Bootstrap'</span>,</div>
-<div class="code-line">            <span class="str">'AJAX'</span>,   <span class="str">'REST API'</span>,</div>
-<div class="code-line">        ];</div>
-<div class="code-line">    }</div>
-<div class="code-line">}</div>
-                        </div>
+            <div class="col-lg-6 d-flex justify-content-center align-items-center mt-4 mt-lg-0">
+                <div class="hero-photo-wrap" id="heroPhotoWrap">
+                    <div class="hero-photo-frame">
+                        <img src="assets/images/hero.jpg" alt="Fayaz Ahmed, Full Stack PHP, Laravel and AI Developer" class="hero-photo" onerror="heroPhotoFallback(this)">
+                        <div class="hero-photo-initials" style="display:none;" aria-hidden="true">FA</div>
                     </div>
-                    <div class="floating-badge badge-laravel">
+                    <div class="floating-badge badge-laravel" aria-hidden="true">
                         <i class="bi bi-box-fill"></i> Laravel 12
                     </div>
-                    <div class="floating-badge badge-php">
+                    <div class="floating-badge badge-php" aria-hidden="true">
                         <i class="bi bi-filetype-php"></i> PHP 8.2
                     </div>
-                    <div class="floating-badge badge-mysql">
+                    <div class="floating-badge badge-mysql" aria-hidden="true">
                         <i class="bi bi-database-fill"></i> MySQL
                     </div>
                 </div>
@@ -2528,6 +2603,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <h3 class="edu-degree">Intermediate — Pre-Engineering</h3>
                         <p class="edu-institution">Deaf Reach School and College, Rashidabad</p>
                     </div>
+                    <img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" class="edu-logo" loading="lazy" onerror="this.style.display='none';">
                 </div>
             </div>
 
@@ -2542,6 +2618,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <h3 class="edu-degree">Secondary Education (Matriculation)</h3>
                         <p class="edu-institution">Deaf Reach School, Hyderabad</p>
                     </div>
+                    <img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" class="edu-logo" loading="lazy" onerror="this.style.display='none';">
                 </div>
             </div>
 
