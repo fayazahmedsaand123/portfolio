@@ -3,14 +3,19 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Fayaz Ahmed — Full Stack PHP, Laravel &amp; AI Developer | Hyderabad, Pakistan</title>
-    <meta name="description" content="Fayaz Ahmed is a self-taught Full Stack PHP & Laravel Developer from Hyderabad, Pakistan, specializing in Laravel, MySQL, management systems, and e-commerce platforms.">
+    <title>Fayaz Ahmed — Laravel and Python AI Developer | Hyderabad, Pakistan</title>
+    <meta name="description" content="Fayaz Ahmed is a self-taught Laravel and Python AI Developer from Hyderabad, Pakistan, building management systems, e-commerce platforms and AI-assisted web applications.">
     <meta name="keywords" content="Fayaz Ahmed, Laravel Developer, PHP Developer, Full Stack Developer, Web Developer, Hyderabad Pakistan, MySQL, Bootstrap, AJAX, REST API">
     <meta name="author" content="Fayaz Ahmed">
     <meta name="robots" content="index, follow">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Fayaz Ahmed — Full Stack PHP, Laravel & AI Developer">
-    <meta property="og:description" content="Self-taught Full Stack Web Developer specializing in PHP, Laravel, MySQL, and modern frontend technologies.">
+    <meta property="og:title" content="Fayaz Ahmed — Laravel and Python AI Developer">
+    <meta property="og:description" content="Self-taught Full Stack Web Developer specializing in PHP, Laravel, MySQL, and AI-assisted web applications.">
+    <meta property="og:url" content="https://fayazahmedsaand123.github.io/portfolio/">
+    <meta property="og:image" content="https://fayazahmedsaand123.github.io/portfolio/assets/images/profile.jpg">
+    <meta name="twitter:card" content="summary">
+    <meta name="theme-color" content="#060c18">
+    <link rel="canonical" href="https://fayazahmedsaand123.github.io/portfolio/">
     <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%233b82f6'/><text x='50%' y='50%' dominant-baseline='central' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='13' fill='white'>FA</text></svg>">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
@@ -202,6 +207,33 @@ h1, h2, h3, h4 {
     width: 32px;
     height: 32px;
     font-size: 11px;
+}
+
+.logo-avatar {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid var(--accent);
+    background: var(--bg-card);
+}
+
+.logo-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transform: scale(1.5);
+    transform-origin: 55% 42%;
+}
+
+.logo-avatar .logo-initials {
+    width: 100%;
+    height: 100%;
+    border-radius: 0;
 }
 
 .logo-text {
@@ -914,7 +946,8 @@ h1, h2, h3, h4 {
     z-index: 2;
 }
 
-.project-card:hover .project-overlay {
+.project-card:hover .project-overlay,
+.project-card:focus-within .project-overlay {
     opacity: 1;
 }
 
@@ -1028,6 +1061,7 @@ h1, h2, h3, h4 {
     z-index: 1;
 }
 
+.project-image { cursor: pointer; }
 .project-img-poster { object-position: center 48%; }
 .project-img-shot   { object-position: center top; }
 
@@ -1069,6 +1103,91 @@ button.proj-link-btn { cursor: pointer; font-family: var(--font-heading); }
 
 @media (max-width: 767.98px) {
     .project-image { height: 220px; }
+}
+
+
+/* ===== HERO PHOTO ===== */
+.hero-photo-wrap {
+    position: relative;
+    width: 100%;
+    max-width: 380px;
+    z-index: 1;
+}
+
+.hero-photo-wrap::before {
+    content: '';
+    position: absolute;
+    inset: 8% -6% -6% 8%;
+    border-radius: var(--radius-lg);
+    background: linear-gradient(135deg, var(--accent), #1d4ed8);
+    opacity: 0.28;
+    filter: blur(32px);
+    z-index: -1;
+}
+
+.hero-photo-frame {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background: var(--bg-card);
+    border: 1px solid var(--border-light);
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.55), 0 0 0 1px rgba(59, 130, 246, 0.12);
+}
+
+.hero-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.hero-photo-initials {
+    position: absolute;
+    inset: 0;
+    align-items: center;
+    justify-content: center;
+    font-family: var(--font-heading);
+    font-size: 5rem;
+    font-weight: 700;
+    color: #fff;
+    background: linear-gradient(135deg, var(--accent), #1d4ed8);
+}
+
+.hero-photo-wrap.is-round { max-width: 340px; }
+
+.hero-photo-wrap.is-round .hero-photo-frame {
+    aspect-ratio: 1 / 1;
+    border-radius: 50%;
+    border: 4px solid var(--accent);
+}
+
+.hero-photo-wrap.is-round .hero-photo { object-position: center; }
+
+@media (max-width: 991.98px) {
+    .hero-photo-wrap { max-width: 300px; }
+    .hero-photo-wrap.is-round { max-width: 280px; }
+}
+
+/* ===== EDUCATION LOGO ===== */
+.edu-details { flex: 1; min-width: 0; }
+
+.edu-logo {
+    height: 44px;
+    width: auto;
+    max-width: 130px;
+    object-fit: contain;
+    background: #fff;
+    border-radius: var(--radius-sm);
+    padding: 5px 9px;
+    margin-left: auto;
+    flex-shrink: 0;
+}
+
+@media (max-width: 575.98px) {
+    .edu-card { flex-wrap: wrap; }
+    .edu-logo { height: 36px; margin-left: 60px; }
 }
 
 /* ===== EXPERIENCE ===== */
@@ -1697,7 +1816,31 @@ a.contact-info-value:hover { color: var(--accent); }
 
     html { scroll-behavior: auto; }
 }
+    
+.stack-row{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:28px 0;border-top:1px solid var(--border)}
+.stack-row h3{font-size:1.1rem}
+.stack{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:12px;margin:0}
+.stack li{display:flex;flex-direction:column;align-items:center;gap:10px;padding:18px 8px;background:var(--bg-card);border:1px solid var(--border);border-radius:var(--radius);font-weight:500;font-size:.85rem;text-align:center}
+.stack img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:8px;padding:4px}
+.stack i{font-size:2.2rem;line-height:44px;color:var(--accent)}
+@media(max-width:767px){.stack-row{grid-template-columns:1fr}}
     </style>
+    <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
+    <script>
+    /* Hero photo: try hero.jpg, then profile.jpg (round style), then initials */
+    window.heroPhotoFallback = function (img) {
+        var wrap = document.getElementById('heroPhotoWrap');
+        if (!img.dataset.fallback) {
+            img.dataset.fallback = '1';
+            if (wrap) wrap.classList.add('is-round');
+            img.src = 'assets/images/profile.jpg';
+        } else {
+            img.style.display = 'none';
+            var ini = img.nextElementSibling;
+            if (ini) ini.style.display = 'flex';
+        }
+    };
+    </script>
 </head>
 <body>
 
@@ -1705,7 +1848,10 @@ a.contact-info-value:hover { color: var(--accent); }
 <nav class="navbar navbar-expand-lg fixed-top" id="mainNav" role="navigation" aria-label="Main navigation">
     <div class="container">
         <a class="navbar-brand logo" href="#hero" aria-label="Fayaz Ahmed — Home">
-            <span class="logo-initials" aria-hidden="true">FA</span>
+            <span class="logo-avatar">
+                <img src="assets/images/profile.jpg" alt="" class="logo-photo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+                <span class="logo-initials" style="display:none;" aria-hidden="true">FA</span>
+            </span>
             <span class="logo-text">Fayaz Ahmed</span>
         </a>
 
@@ -1756,7 +1902,7 @@ a.contact-info-value:hover { color: var(--accent); }
                 </h1>
 
                 <div class="hero-title mb-4" aria-live="polite">
-                    <span class="static-title" aria-hidden="true">Full Stack </span>
+                    
                     <span class="typing-wrapper">
                         <span class="typing-text" id="typingText"></span><span class="typing-cursor" aria-hidden="true">|</span>
                     </span>
@@ -1764,7 +1910,7 @@ a.contact-info-value:hover { color: var(--accent); }
 
                 <p class="hero-desc mb-5">
                     I build modern, database-driven web applications using
-                    PHP, Laravel, MySQL, modern frontend technologies, and AI-assisted development tools.
+                    Laravel, Python AI, MySQL, modern frontend technologies, and AI-assisted development tools.
                 </p>
 
                 <div class="hero-buttons mb-5">
@@ -1789,44 +1935,19 @@ a.contact-info-value:hover { color: var(--accent); }
                 </div>
             </div>
 
-            <div class="col-lg-6 d-none d-lg-flex justify-content-center align-items-center" aria-hidden="true">
-                <div class="code-visual">
-                    <div class="code-window">
-                        <div class="window-bar">
-                            <span class="window-dot dot-red"></span>
-                            <span class="window-dot dot-yellow"></span>
-                            <span class="window-dot dot-green"></span>
-                            <span class="window-filename">FayazAhmed.php</span>
-                        </div>
-                        <div class="code-content">
-<div class="code-line"><span class="kw">&lt;?php</span></div>
-<div class="code-line"></div>
-<div class="code-line"><span class="kw">namespace</span> <span class="ns">App\Developers</span>;</div>
-<div class="code-line"></div>
-<div class="code-line"><span class="kw">class</span> <span class="cls">FayazAhmed</span> <span class="kw">extends</span> <span class="cls">Developer</span></div>
-<div class="code-line">{</div>
-<div class="code-line">    <span class="prop">public</span> <span class="kw">string</span> <span class="var">$name</span> = <span class="str">'Fayaz Ahmed'</span>;</div>
-<div class="code-line">    <span class="prop">public</span> <span class="kw">string</span> <span class="var">$role</span> = <span class="str">'Full Stack Developer'</span>;</div>
-<div class="code-line">    <span class="prop">public</span> <span class="kw">string</span> <span class="var">$location</span> = <span class="str">'Hyderabad, PK'</span>;</div>
-<div class="code-line"></div>
-<div class="code-line">    <span class="prop">public function</span> <span class="fnname">skills</span>(): <span class="cls">array</span></div>
-<div class="code-line">    {</div>
-<div class="code-line">        <span class="kw">return</span> [</div>
-<div class="code-line">            <span class="str">'Laravel'</span>, <span class="str">'PHP'</span>,</div>
-<div class="code-line">            <span class="str">'MySQL'</span>,  <span class="str">'Bootstrap'</span>,</div>
-<div class="code-line">            <span class="str">'AJAX'</span>,   <span class="str">'REST API'</span>,</div>
-<div class="code-line">        ];</div>
-<div class="code-line">    }</div>
-<div class="code-line">}</div>
-                        </div>
+            <div class="col-lg-6 d-flex justify-content-center align-items-center mt-4 mt-lg-0">
+                <div class="hero-photo-wrap" id="heroPhotoWrap">
+                    <div class="hero-photo-frame">
+                        <img src="assets/images/hero.jpg" alt="Fayaz Ahmed, Laravel and Python AI Developer" class="hero-photo" onerror="heroPhotoFallback(this)">
+                        <div class="hero-photo-initials" style="display:none;" aria-hidden="true">FA</div>
                     </div>
-                    <div class="floating-badge badge-laravel">
+                    <div class="floating-badge badge-laravel" aria-hidden="true">
                         <i class="bi bi-box-fill"></i> Laravel 12
                     </div>
-                    <div class="floating-badge badge-php">
+                    <div class="floating-badge badge-php" aria-hidden="true">
                         <i class="bi bi-filetype-php"></i> PHP 8.2
                     </div>
-                    <div class="floating-badge badge-mysql">
+                    <div class="floating-badge badge-mysql" aria-hidden="true">
                         <i class="bi bi-database-fill"></i> MySQL
                     </div>
                 </div>
@@ -1858,7 +1979,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="avatar-ring" aria-hidden="true"></div>
                     </div>
                     <h3 class="about-name mt-3">Fayaz Ahmed</h3>
-                    <p class="about-role-label">Full Stack PHP, Laravel &amp; AI Developer</p>
+                    <p class="about-role-label">Laravel and Python AI Developer</p>
 
                     <div class="about-stats">
                         <div class="stat-item">
@@ -1949,119 +2070,13 @@ a.contact-info-value:hover { color: var(--accent); }
 
 <!-- ===== SKILLS ===== -->
 <section class="section-padding bg-alt" id="skills" aria-label="Technical Skills">
-    <div class="container">
-        <div class="section-header" data-reveal>
-            <h2 class="section-title">Technical Skills</h2>
-            <p class="section-subtitle">Technologies and tools I work with</p>
-        </div>
-
-        <div class="row g-4">
-
-            <div class="col-sm-6 col-lg-4" data-reveal>
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="skill-cat-icon"><i class="bi bi-code-slash" aria-hidden="true"></i></div>
-                        <h3 class="skill-cat-title">Languages</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag"><i class="bi bi-filetype-php" aria-hidden="true"></i> PHP</span>
-                        <span class="skill-tag"><i class="bi bi-filetype-js" aria-hidden="true"></i> JavaScript</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-sm-6 col-lg-4" data-reveal>
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="skill-cat-icon"><i class="bi bi-layers-fill" aria-hidden="true"></i></div>
-                        <h3 class="skill-cat-title">Frameworks</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag skill-tag-accent"><i class="bi bi-box-fill" aria-hidden="true"></i> Laravel</span>
-                        <span class="skill-tag"><i class="bi bi-filetype-jsx" aria-hidden="true"></i> React</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-sm-6 col-lg-4" data-reveal>
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="skill-cat-icon"><i class="bi bi-palette-fill" aria-hidden="true"></i></div>
-                        <h3 class="skill-cat-title">Frontend</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag"><i class="bi bi-filetype-html" aria-hidden="true"></i> HTML5</span>
-                        <span class="skill-tag"><i class="bi bi-filetype-css" aria-hidden="true"></i> CSS3</span>
-                        <span class="skill-tag"><i class="bi bi-bootstrap-fill" aria-hidden="true"></i> Bootstrap 5</span>
-                        <span class="skill-tag"><i class="bi bi-lightning-fill" aria-hidden="true"></i> AJAX</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-sm-6 col-lg-4" data-reveal>
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="skill-cat-icon"><i class="bi bi-server" aria-hidden="true"></i></div>
-                        <h3 class="skill-cat-title">Backend</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag"><i class="bi bi-filetype-php" aria-hidden="true"></i> PHP</span>
-                        <span class="skill-tag skill-tag-accent"><i class="bi bi-box-fill" aria-hidden="true"></i> Laravel</span>
-                        <span class="skill-tag"><i class="bi bi-diagram-3-fill" aria-hidden="true"></i> REST APIs</span>
-                        <span class="skill-tag"><i class="bi bi-layers-fill" aria-hidden="true"></i> MVC Architecture</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-sm-6 col-lg-4" data-reveal>
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="skill-cat-icon"><i class="bi bi-database-fill" aria-hidden="true"></i></div>
-                        <h3 class="skill-cat-title">Database &amp; Tools</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag"><i class="bi bi-database-fill" aria-hidden="true"></i> MySQL</span>
-                        <span class="skill-tag"><i class="bi bi-git" aria-hidden="true"></i> Git</span>
-                        <span class="skill-tag"><i class="bi bi-github" aria-hidden="true"></i> GitHub</span>
-                        <span class="skill-tag"><i class="bi bi-hdd-fill" aria-hidden="true"></i> Laragon</span>
-                        <span class="skill-tag"><i class="bi bi-hdd-stack-fill" aria-hidden="true"></i> XAMPP</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-sm-6 col-lg-4" data-reveal>
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="skill-cat-icon"><i class="bi bi-stars" aria-hidden="true"></i></div>
-                        <h3 class="skill-cat-title">AI-Assisted Development</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag skill-tag-accent"><i class="bi bi-robot" aria-hidden="true"></i> Claude</span>
-                        <span class="skill-tag"><i class="bi bi-stars" aria-hidden="true"></i> Gemini</span>
-                        <span class="skill-tag"><i class="bi bi-terminal-fill" aria-hidden="true"></i> OpenCode</span>
-                        <span class="skill-tag"><i class="bi bi-meta" aria-hidden="true"></i> Meta AI</span>
-                        <span class="skill-tag"><i class="bi bi-chat-dots-fill" aria-hidden="true"></i> ChatGPT</span>
-                        <span class="skill-tag"><i class="bi bi-cpu-fill" aria-hidden="true"></i> OpenAI API</span>
-                        <span class="skill-tag"><i class="bi bi-chat-square-text-fill" aria-hidden="true"></i> AI Chatbots</span>
-                    </div>
-                </div>
-            </div>
-
-            <div class="col-sm-6 col-lg-4" data-reveal>
-                <div class="skill-category-card">
-                    <div class="skill-cat-header">
-                        <div class="skill-cat-icon"><i class="bi bi-globe2" aria-hidden="true"></i></div>
-                        <h3 class="skill-cat-title">Freelance Platforms</h3>
-                    </div>
-                    <div class="skill-tags">
-                        <span class="skill-tag"><i class="bi bi-briefcase-fill" aria-hidden="true"></i> Fiverr</span>
-                        <span class="skill-tag"><i class="bi bi-laptop-fill" aria-hidden="true"></i> Freelancer.com</span>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </div>
+<div class="container">
+<div class="section-header"><h2 class="section-title">Technical Skills</h2>
+<p class="section-subtitle">Frontend, backend and AI tools I work with</p></div>
+<div class="stack-row"><h3><i class="bi bi-window" aria-hidden="true"></i> Frontend</h3><ul class="stack"><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" alt=""><span>HTML5</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" alt=""><span>CSS3</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/javascript/javascript-original.svg" alt=""><span>JavaScript</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" alt=""><span>React</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/bootstrap/bootstrap-original.svg" alt=""><span>Bootstrap 5</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt=""><span>Tailwind CSS</span></li><li><i class="bi bi-arrow-repeat" aria-hidden="true"></i><span>AJAX</span></li></ul></div>
+<div class="stack-row"><h3><i class="bi bi-hdd-network" aria-hidden="true"></i> Backend</h3><ul class="stack"><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/laravel/laravel-original.svg" alt=""><span>Laravel 12</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/php/php-original.svg" alt=""><span>PHP 8.2</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mysql/mysql-original.svg" alt=""><span>MySQL</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" alt=""><span>Python</span></li><li><i class="bi bi-diagram-3" aria-hidden="true"></i><span>REST API</span></li></ul></div>
+<div class="stack-row"><h3><i class="bi bi-stars" aria-hidden="true"></i> AI and tools</h3><ul class="stack"><li><i class="bi bi-cpu" aria-hidden="true"></i><span>Python AI</span></li><li><img src="assets/images/logos/claude.png" alt=""><span>Claude</span></li><li><img src="assets/images/logos/opencode.png" alt=""><span>OpenCode</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" alt=""><span>Git</span></li><li><i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span></li></ul></div>
+</div>
 </section>
 
 <!-- ===== PROJECTS ===== -->
@@ -2078,7 +2093,7 @@ a.contact-info-value:hover { color: var(--accent); }
             <button class="filter-btn" data-filter="ajax">AJAX</button>
             <button class="filter-btn" data-filter="mysql">MySQL</button>
             <button class="filter-btn" data-filter="bootstrap">Bootstrap</button>
-            <button class="filter-btn" data-filter="react">React</button>
+            
         </div>
 
         <p class="demo-note">Screenshots show demo data. Hover a project and click Preview to see the full image.</p>
@@ -2151,7 +2166,7 @@ a.contact-info-value:hover { color: var(--accent); }
                             <span class="project-tech-badge">Bootstrap 5</span>
                         </div>
                         <h3 class="project-title">Attendance Management System</h3>
-                        <p class="project-desc">University-level attendance system for the University of Sindh Jamshoro — rebuilt from a legacy VB desktop app, featuring cascading AJAX dropdowns, live search, and print-ready attendance reports.</p>
+                        <p class="project-desc">University-level attendance system — rebuilt from a legacy VB desktop app, featuring cascading AJAX dropdowns, live search, and print-ready attendance reports.</p>
                         <div class="project-stats">
                             <div class="proj-stat"><i class="bi bi-people-fill" aria-hidden="true"></i> 3 Roles</div>
                             <div class="proj-stat"><i class="bi bi-lightning-fill" aria-hidden="true"></i> Cascading AJAX</div>
@@ -2278,12 +2293,12 @@ a.contact-info-value:hover { color: var(--accent); }
             </div>
 
             <!-- 6. Hospital Management System -->
-            <div class="col-lg-6" data-filter-item data-tags="laravel php mysql bootstrap ajax react" data-reveal>
+            <div class="col-lg-6" data-filter-item data-tags="laravel php mysql bootstrap ajax" data-reveal>
                 <article class="project-card">
                     <div class="project-image proj-img-6">
                         <div class="project-overlay">
                             <div class="project-links-overlay">
-                                <button type="button" class="proj-link-btn" data-preview="assets/images/hospital.jpg" data-title="Hospital Management System" aria-label="Preview Hospital Management System screenshot">
+                                <button type="button" class="proj-link-btn" data-preview="assets/images/hospital.png" data-title="Hospital Management System" aria-label="Preview Hospital Management System screenshot">
                                     <i class="bi bi-eye-fill" aria-hidden="true"></i> Preview
                                 </button>
                                 <a href="https://github.com/fayazahmedsaand123/hospital-management-system" class="proj-link-btn" target="_blank" rel="noopener noreferrer" aria-label="Hospital Management System on GitHub">
@@ -2294,14 +2309,14 @@ a.contact-info-value:hover { color: var(--accent); }
                         <div class="project-visual">
                             <i class="bi bi-hospital-fill project-icon" aria-hidden="true"></i>
                         </div>
-                        <img src="assets/images/hospital.jpg" alt="Hospital Management System screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
+                        <img src="assets/images/hospital.png" alt="Hospital Management System screenshot" class="project-img project-img-poster" loading="lazy" onerror="this.style.display='none';">
                     </div>
                     <div class="project-body">
                         <div class="project-meta">
                             <span class="project-tech-badge">Laravel 12</span>
-                            <span class="project-tech-badge">React</span>
+                            <span class="project-tech-badge">Bootstrap 5</span>
                             <span class="project-tech-badge">MySQL</span>
-                            <span class="project-tech-badge">REST API</span>
+                            <span class="project-tech-badge">Blade</span>
                         </div>
                         <h3 class="project-title">Hospital Management System</h3>
                         <p class="project-desc">Full hospital management platform with patient registration, billing, prescriptions, medical reports, and patient history tracking — serving Admin, Doctor, and Receptionist roles.</p>
@@ -2440,7 +2455,7 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="exp-content">
                         <h3 class="exp-title">REST API Development</h3>
                         <p class="exp-period">2025 — Present</p>
-                        <p class="exp-desc">Building Laravel REST APIs with token authentication, resource controllers, and clean JSON response structures — including the Hospital Management System API backend with a React frontend.</p>
+                        <p class="exp-desc">Building Laravel REST APIs with token authentication, resource controllers, and clean JSON response structures.</p>
                     </div>
                 </div>
             </div>
@@ -2520,6 +2535,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <h3 class="edu-degree">Intermediate — Pre-Engineering</h3>
                         <p class="edu-institution">Deaf Reach School and College, Rashidabad</p>
                     </div>
+                    <img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" class="edu-logo" loading="lazy" onerror="this.style.display='none';">
                 </div>
             </div>
 
@@ -2534,6 +2550,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <h3 class="edu-degree">Secondary Education (Matriculation)</h3>
                         <p class="edu-institution">Deaf Reach School, Hyderabad</p>
                     </div>
+                    <img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" class="edu-logo" loading="lazy" onerror="this.style.display='none';">
                 </div>
             </div>
 
@@ -2692,7 +2709,7 @@ a.contact-info-value:hover { color: var(--accent); }
                     <span class="logo-initials logo-sm" aria-hidden="true">FA</span>
                     <div class="footer-brand-text">
                         <strong>Fayaz Ahmed</strong>
-                        <small>Full Stack PHP, Laravel &amp; AI Developer</small>
+                        <small>Laravel and Python AI Developer</small>
                     </div>
                 </div>
             </div>
@@ -2853,7 +2870,7 @@ document.addEventListener('DOMContentLoaded', function () {
     var typingEl = document.getElementById('typingText');
 
     if (typingEl) {
-        var words      = ['PHP Developer', 'Laravel Developer', 'AI-Assisted Developer', 'Web App Developer'];
+        var words      = ['Laravel and Python AI Developer', 'Full Stack Web Developer'];
         var wordIndex  = 0;
         var charIndex  = 0;
         var isDeleting = false;
@@ -3044,8 +3061,16 @@ document.addEventListener('DOMContentLoaded', function () {
         });
     });
 
+    document.querySelectorAll('.project-image').forEach(function (box) {
+        box.addEventListener('click', function (e) {
+            if (e.target.closest('a, button')) return;
+            var btn = box.querySelector('[data-preview]');
+            if (btn) btn.click();
+        });
+    });
+
     modalEl.addEventListener('hidden.bs.modal', function () {
-        imgEl.src = '';
+        imgEl.removeAttribute('src');
     });
 });
 </script>
