@@ -1824,7 +1824,14 @@ a.contact-info-value:hover { color: var(--accent); }
 .stack img{width:44px;height:44px;object-fit:contain;background:#fff;border-radius:8px;padding:4px}
 .stack i{font-size:2.2rem;line-height:44px;color:var(--accent)}
 @media(max-width:767px){.stack-row{grid-template-columns:1fr}}
-    </style>
+    
+.tb{position:absolute;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 8px;background:#fff;color:#0f172a;border:1px solid #e2e8f0;border-radius:100px;font:600 .8rem var(--font-heading);white-space:nowrap;box-shadow:0 10px 26px rgba(2,8,23,.25);animation:float 4s ease-in-out infinite;z-index:2}
+.tb img{width:26px;height:26px}
+.tb1{top:8%;left:-40px}.tb2{top:8%;right:-40px;animation-delay:.6s}
+.tb3{top:45%;left:-64px;animation-delay:1.2s}.tb4{top:45%;right:-64px;animation-delay:1.8s}
+.tb5{bottom:4%;left:-30px;animation-delay:2.4s}.tb6{bottom:4%;right:-30px;animation-delay:3s}
+@media(max-width:991.98px){.tech-orbit{display:flex;flex-wrap:wrap;justify-content:center;gap:8px;margin-top:20px}.tb{position:static;animation:none}}
+</style>
     <noscript><style>[data-reveal]{opacity:1 !important;transform:none !important;}</style></noscript>
     <script>
     /* Hero photo: try hero.jpg, then profile.jpg (round style), then initials */
@@ -1941,15 +1948,7 @@ a.contact-info-value:hover { color: var(--accent); }
                         <img src="assets/images/hero.jpg" alt="Fayaz Ahmed, Laravel and Python AI Developer" class="hero-photo" onerror="heroPhotoFallback(this)">
                         <div class="hero-photo-initials" style="display:none;" aria-hidden="true">FA</div>
                     </div>
-                    <div class="floating-badge badge-laravel" aria-hidden="true">
-                        <i class="bi bi-box-fill"></i> Laravel 12
-                    </div>
-                    <div class="floating-badge badge-php" aria-hidden="true">
-                        <i class="bi bi-filetype-php"></i> PHP 8.2
-                    </div>
-                    <div class="floating-badge badge-mysql" aria-hidden="true">
-                        <i class="bi bi-database-fill"></i> MySQL
-                    </div>
+                    <div class="tech-orbit"><span class="tb tb1"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/laravel/laravel-original.svg" alt="">Laravel 12</span><span class="tb tb2"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/php/php-original.svg" alt="">PHP 8.2</span><span class="tb tb3"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" alt="">Python</span><span class="tb tb4"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" alt="">React</span><span class="tb tb5"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mysql/mysql-original.svg" alt="">MySQL</span><span class="tb tb6"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt="">Tailwind CSS</span></div>
                 </div>
             </div>
 
