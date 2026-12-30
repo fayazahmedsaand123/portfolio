@@ -1848,6 +1848,16 @@ a.contact-info-value:hover { color: var(--accent); }
         }
     };
     </script>
+<style>
+.edu-card:has(.edu-logo-big) { display: flex; align-items: stretch; gap: 24px; padding: 14px; }
+.edu-logo-big { width: 46%; max-width: 300px; flex-shrink: 0; display: flex; align-items: center; background: #fff; border-radius: 10px; padding: 24px 14px; }
+.edu-logo-big img { display: block; width: 100%; aspect-ratio: 5 / 1; object-fit: cover; }
+.edu-card:has(.edu-logo-big) .edu-details { align-self: center; }
+@media (max-width: 575.98px) {
+    .edu-card:has(.edu-logo-big) { flex-direction: column; gap: 14px; }
+    .edu-logo-big { width: 100%; max-width: none; }
+}
+</style>
 </head>
 <body>
 
@@ -2507,12 +2517,11 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="edu-line"></div>
                 </div>
                 <div class="edu-card">
-                    <div class="edu-icon" aria-hidden="true"><i class="bi bi-mortarboard-fill"></i></div>
+                    <div class="edu-logo-big"><img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" loading="lazy"></div>
                     <div class="edu-details">
                         <h3 class="edu-degree">Intermediate — Pre-Engineering</h3>
                         <p class="edu-institution">Deaf Reach School and College, Rashidabad</p>
                     </div>
-                    <img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" class="edu-logo" loading="lazy" onerror="this.style.display='none';">
                 </div>
             </div>
 
@@ -2522,12 +2531,11 @@ a.contact-info-value:hover { color: var(--accent); }
                     <div class="edu-dot"></div>
                 </div>
                 <div class="edu-card">
-                    <div class="edu-icon" aria-hidden="true"><i class="bi bi-book-fill"></i></div>
+                    <div class="edu-logo-big"><img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" loading="lazy"></div>
                     <div class="edu-details">
                         <h3 class="edu-degree">Secondary Education (Matriculation)</h3>
                         <p class="edu-institution">Deaf Reach School, Hyderabad</p>
                     </div>
-                    <img src="assets/images/deaf-reach.jpg" alt="Deaf Reach logo" class="edu-logo" loading="lazy" onerror="this.style.display='none';">
                 </div>
             </div>
 
