@@ -1885,6 +1885,11 @@ a.contact-info-value:hover { color: var(--accent); }
 #projectGrid.collapsed > [data-filter-item]:nth-of-type(n+7) { display: none; }
 .more-wrap { text-align: center; margin-top: 32px; }
 </style>
+<style>
+.skill-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-bottom: 24px; }
+.skill-tab { border: 1px solid var(--border); background: var(--bg-card); color: var(--text-secondary); border-radius: 100px; padding: 8px 18px; font-weight: 600; font-size: .85rem; }
+.skill-tab.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+</style>
 </head>
 <body>
 
@@ -2114,7 +2119,7 @@ a.contact-info-value:hover { color: var(--accent); }
 <p class="section-subtitle">Frontend, backend and AI tools I work with</p></div>
 <div class="stack-row"><h3><i class="bi bi-window" aria-hidden="true"></i> Frontend</h3><ul class="stack"><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/html5/html5-original.svg" alt=""><span>HTML5</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/css3/css3-original.svg" alt=""><span>CSS3</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/javascript/javascript-original.svg" alt=""><span>JavaScript</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/react/react-original.svg" alt=""><span>React</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/bootstrap/bootstrap-original.svg" alt=""><span>Bootstrap 5</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/tailwindcss/tailwindcss-original.svg" alt=""><span>Tailwind CSS</span></li><li><i class="bi bi-arrow-repeat" aria-hidden="true"></i><span>AJAX</span></li></ul></div>
 <div class="stack-row"><h3><i class="bi bi-hdd-network" aria-hidden="true"></i> Backend</h3><ul class="stack"><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/laravel/laravel-original.svg" alt=""><span>Laravel 12</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/php/php-original.svg" alt=""><span>PHP 8.2</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/mysql/mysql-original.svg" alt=""><span>MySQL</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/python/python-original.svg" alt=""><span>Python</span></li><li><i class="bi bi-diagram-3" aria-hidden="true"></i><span>REST API</span></li></ul></div>
-<div class="stack-row"><h3><i class="bi bi-stars" aria-hidden="true"></i> AI and tools</h3><ul class="stack"><li><i class="bi bi-cpu" aria-hidden="true"></i><span>Python AI</span></li><li><img src="assets/images/logos/claude.png" alt=""><span>Claude</span></li><li><img src="assets/images/logos/opencode.png" alt=""><span>OpenCode</span></li><li><img src="assets/images/logos/gemini.png" alt=""><span>Gemini</span></li><li><img src="assets/images/logos/meta-ai.png" alt=""><span>Meta AI</span></li><li><img src="assets/images/logos/chatgpt.png" alt=""><span>ChatGPT</span></li><li><img src="assets/images/logos/workbuddy.png" alt=""><span>WorkBuddy AI</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" alt=""><span>Git</span></li><li><i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span></li></ul></div>
+<div class="stack-row"><h3><i class="bi bi-stars" aria-hidden="true"></i> AI and tools</h3><ul class="stack"><li><i class="bi bi-cpu" aria-hidden="true"></i><span>Python AI</span></li><li><img src="assets/images/logos/claude.png" alt=""><span>Claude</span></li><li><img src="assets/images/logos/opencode.png" alt=""><span>OpenCode</span></li><li><img src="assets/images/logos/gemini.png" alt=""><span>Gemini</span></li><li><img src="assets/images/logos/meta-ai.png" alt=""><span>Meta AI</span></li><li><img src="assets/images/logos/chatgpt.png" alt=""><span>ChatGPT</span></li><li><img src="assets/images/logos/workbuddy.png" alt=""><span>WorkBuddy AI</span></li><li><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.16.0/icons/git/git-original.svg" alt=""><span>Git</span></li><li><i class="bi bi-github" aria-hidden="true"></i><span>GitHub</span></li><li><img src="https://cdn.jsdelivr.net/npm/simple-icons@13.21.0/icons/vscodium.svg" alt=""><span>VSCodium</span></li></ul></div>
 </div>
 </section>
 
@@ -3168,6 +3173,26 @@ document.addEventListener('DOMContentLoaded', function () {
         b.addEventListener('click', function () { filter = b.getAttribute('data-filter'); draw(); });
     });
     draw();
+})();
+</script>
+<script>
+(function () {
+    var rows = Array.prototype.slice.call(document.querySelectorAll('#skills .stack-row'));
+    if (rows.length !== 3) return;
+    var bar = document.createElement('div');
+    bar.className = 'skill-tabs';
+    ['All Stack', 'Frontend', 'Backend & Database', 'AI & Tools'].forEach(function (name, i) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'skill-tab' + (i === 0 ? ' active' : '');
+        b.textContent = name;
+        b.addEventListener('click', function () {
+            bar.querySelectorAll('button').forEach(function (x) { x.classList.toggle('active', x === b); });
+            rows.forEach(function (row, n) { row.style.display = (i === 0 || n === i - 1) ? '' : 'none'; });
+        });
+        bar.appendChild(b);
+    });
+    rows[0].before(bar);
 })();
 </script>
 </body>
