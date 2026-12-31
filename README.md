@@ -1,19 +1,15 @@
-# 🌐 Fayaz Ahmed — Portfolio Website
+# Fayaz Ahmed | Portfolio
 
-> Live portfolio of Fayaz Ahmed, Full Stack PHP & Laravel Developer from Hyderabad, Pakistan.
+Self-taught Laravel and Python AI Developer from Hyderabad, Pakistan.
 
-## 🔗 Live Website
-👉 [fayazahmedsaand123.github.io/portfolio](https://fayazahmedsaand123.github.io/portfolio)
+## Live Website
+https://fayazahmedsaand123.github.io/portfolio/
 
-## 🛠️ Built With
-- HTML5
-- CSS3
-- Bootstrap 5
-- JavaScript (Vanilla)
-- Bootstrap Icons
-- Google Fonts
+## Built With
+HTML5, CSS3, Bootstrap 5, JavaScript, Bootstrap Icons and Google Fonts
 
-## 📬 Contact
-- 📧 Fayazahmedsaand93@gmail.com
-- 💼 [Fiverr](https://www.fiverr.com/fayazahmed13)
-- 🧑‍💻 [GitHub](https://github.com/fayazahmedsaand123)
+## Contact
+- Email: laracodepk@gmail.com
+- Fiverr: https://www.fiverr.com/laracodedev
+- LinkedIn: https://www.linkedin.com/in/laracode-dev-98936344b
+- GitHub: https://github.com/fayazahmedsaand123
