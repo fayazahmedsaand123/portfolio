@@ -1,80 +1,516 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.3
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R /F3 4 0 R
+/PageMode /UseNone
+/Pages 2 0 R
+/Type /Catalog
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Count 1
+/Kids [ 3 0 R ]
+/Type /Pages
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Contents 4 0 R
+/MediaBox [ 0 0 595.2756 841.8898 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
 >>
 endobj
 4 0 obj
 <<
-/BaseFont /Helvetica-Oblique /Encoding /WinAnsiEncoding /Name /F3 /Subtype /Type1 /Type /Font
+/Length 9279
 >>
+stream
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 36 799.8898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 188.8678 0 Td (FAYAZ AHMED) Tj T* -188.8678 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 784.8898 cm
+q
+.058824 .486275 .52549 rg
+BT 1 0 0 1 0 3 Tm /F1 12 Tf 15 TL 173.5938 0 Td (Laravel and Python AI Developer) Tj T* -173.5938 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 773.4898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL 34.2438 0 Td (Hyderabad, Sindh, Pakistan \177 0349-9050580 \(Telenor\) \177 0329-2073348 \(Jazz\) \177 Fayazahmedsaand93@gmail.com) Tj T* -34.2438 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 762.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL 76.4088 0 Td (github.com/fayazahmedsaand123 \177 fiverr.com/laracodedev \177 freelancer.com/u/fayazahmeds9) Tj T* -76.4088 0 Td ET
+Q
+Q
+q
+1 0 0 1 36 755.0898 cm
+Q
+q
+1 0 0 1 36 743.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (ABOUT ME) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 741.0898 cm
+q
+1 w
+1 J
+.058824 .486275 .52549 RG
+n 0 0 m 523.2756 0 l S
+Q
+Q
+q
+1 0 0 1 36 715.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 13.8 Tm /F1 9 Tf 11.4 TL (A deaf developer who communicates exclusively through text, resulting in clear, focused and responsive written communication.) Tj T* (Comfortable collaborating through chat, email and project management tools.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 708.2898 cm
+Q
+q
+1 0 0 1 36 696.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (PROFESSIONAL SUMMARY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 694.2898 cm
+q
+1 w
+1 J
+.058824 .486275 .52549 RG
+n 0 0 m 523.2756 0 l S
+Q
+Q
+q
+1 0 0 1 36 657.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 25.2 Tm /F1 9 Tf 11.4 TL (Self-taught Full Stack Web Developer working with Laravel, PHP and Python AI, with hands-on experience building REST APIs,) Tj T* (MVC web applications and dynamic frontends. Proficient in MySQL, Ajax and Bootstrap. Builds with AI-assisted coding tools and) Tj T* (reviews and tests each project. Active on Fiverr and Freelancer.com.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 650.0898 cm
+Q
+q
+1 0 0 1 36 638.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (TECHNICAL SKILLS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 636.0898 cm
+q
+1 w
+1 J
+.058824 .486275 .52549 RG
+n 0 0 m 523.2756 0 l S
+Q
+Q
+q
+1 0 0 1 36 621.6898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Languages:) Tj /F1 9 Tf ( PHP, Python, JavaScript) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 610.2898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Frameworks:) Tj /F1 9 Tf ( Laravel, React) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 598.8898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Frontend:) Tj /F1 9 Tf ( HTML, CSS, Bootstrap, Tailwind CSS, JavaScript, Ajax) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 587.4898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Backend:) Tj /F1 9 Tf ( REST APIs, MVC Architecture) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 576.0898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Database and Tools:) Tj /F1 9 Tf ( MySQL, Git, GitHub, Laragon, XAMPP) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 564.6898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (AI:) Tj /F1 9 Tf ( Python AI, OpenAI API, AI chatbots, ChatGPT, Claude, Gemini) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 557.6898 cm
+Q
+q
+1 0 0 1 36 545.6898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (KEY PROJECTS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 543.6898 cm
+q
+1 w
+1 J
+.058824 .486275 .52549 RG
+n 0 0 m 523.2756 0 l S
+Q
+Q
+q
+1 0 0 1 36 538.6898 cm
+Q
+q
+1 0 0 1 36 527.2898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (School Management System) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 12, PHP 8.2, MySQL, Bootstrap 5, Ajax, Chart.js) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 515.8898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (7 roles, 14 modules and 43 database tables.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 504.4898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Attendance, timetable, fees, exam results, analytics and a public website.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 502.4898 cm
+Q
+q
+1 0 0 1 36 491.0898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Attendance System) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 12, MySQL, Bootstrap 5, Ajax) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 479.6898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Role-based attendance for Administrator, Attendance Staff and Teacher.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 468.2898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Cascading Ajax lookups, live search and print-ready reports.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 466.2898 cm
+Q
+q
+1 0 0 1 36 454.8898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Job Portal) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 9, Tailwind CSS, Chart.js) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 443.4898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Job listing portal deployed live: job-portal-production-1e04.up.railway.app) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 441.4898 cm
+Q
+q
+1 0 0 1 36 430.0898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (ShopZone E-Commerce Platform) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 12, MySQL, Bootstrap 5, Ajax, Chart.js) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 418.6898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (127 products, 14 categories, 54 brands, cart, wishlist, coupons and order tracking.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 407.2898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Checkout with COD, JazzCash, Easypaisa and bank transfer, with stock tracking.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 405.2898 cm
+Q
+q
+1 0 0 1 36 393.8898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Nexora Business Website \(demo\)) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 12, React 19, Inertia.js, Tailwind CSS 4, MySQL) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 382.4898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Corporate website with contact and quote forms and an admin panel with charts.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 380.4898 cm
+Q
+q
+1 0 0 1 36 369.0898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Hospital Management System) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 12, MySQL, Bootstrap 5, Ajax) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 357.6898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Patient registration, billing, prescriptions, reports and patient history.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 355.6898 cm
+Q
+q
+1 0 0 1 36 344.2898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Hostel Management System) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 12, MySQL, Bootstrap 5, Ajax) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 332.8898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Room allocation, students, fees and complaints for Admin and Student roles.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 330.8898 cm
+Q
+q
+1 0 0 1 36 319.4898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Library Management System) Tj /F1 9 Tf ( | ) Tj /F3 9 Tf .058824 .486275 .52549 rg (Laravel 12, MySQL, Bootstrap 5) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 308.0898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (13 modules, 12 tables and Admin, Librarian and Student dashboards.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 301.0898 cm
+Q
+q
+1 0 0 1 36 289.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (CERTIFICATIONS) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 287.0898 cm
+q
+1 w
+1 J
+.058824 .486275 .52549 RG
+n 0 0 m 523.2756 0 l S
+Q
+Q
+q
+1 0 0 1 36 272.6898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (Python AI Engineer Internship, MIT Software Solution, Hyderabad \(Jul to Sep 2026\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 261.2898 cm
+q
+BT 1 0 0 1 10 2.4 Tm /F1 10 Tf 12 TL 0 0 0 rg (\177) Tj ET
+0 0 0 rg
+BT 1 0 0 1 20 2.4 Tm /F1 9 Tf 11.4 TL (NAVTTC Mobile Application Development \(Grade B\), MIT Software Solution, Hyderabad \(2025\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 254.2898 cm
+Q
+q
+1 0 0 1 36 242.2898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (EDUCATION) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 240.2898 cm
+q
+1 w
+1 J
+.058824 .486275 .52549 RG
+n 0 0 m 523.2756 0 l S
+Q
+Q
+q
+1 0 0 1 36 225.8898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Deaf Reach School, Hyderabad) Tj /F1 9 Tf (: Secondary Education \(2018 to 2022\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 214.4898 cm
+q
+BT 1 0 0 1 0 2.4 Tm 11.4 TL /F2 9 Tf 0 0 0 rg (Deaf Reach School and College, Rashidabad) Tj /F1 9 Tf (: Intermediate, Pre-Engineering \(2022 to 2024\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 207.4898 cm
+Q
+q
+1 0 0 1 36 195.4898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 1.5 Tm /F2 10.5 Tf 12 TL (SELF-LEARNING TIMELINE) Tj T* ET
+Q
+Q
+q
+1 0 0 1 36 193.4898 cm
+q
+1 w
+1 J
+.058824 .486275 .52549 RG
+n 0 0 m 523.2756 0 l S
+Q
+Q
+q
+1 0 0 1 36 179.0898 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2.4 Tm /F1 9 Tf 11.4 TL (PHP \(Oct 2024\), MySQL \(Jan 2025\), Ajax \(Feb 2025\), Laravel \(Apr 2025\), Python \(Jul 2026\)) Tj T* ET
+Q
+Q
+ 
+
+endstream
 endobj
 5 0 obj
 <<
-/Contents 9 0 R /MediaBox [ 0 0 595.2756 841.8898 ] /Parent 8 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/F1 6 0 R
+/F2 7 0 R
+/F3 8 0 R
 >>
 endobj
 6 0 obj
 <<
-/PageMode /UseNone /Pages 8 0 R /Type /Catalog
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 7 0 obj
 <<
-/Author (anonymous) /CreationDate (D:20261229120951+00'00') /Creator (anonymous) /Keywords () /ModDate (D:20261229120951+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (unspecified) /Title (untitled) /Trapped /False
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 8 0 obj
 <<
-/Count 1 /Kids [ 5 0 R ] /Type /Pages
+/BaseFont /Helvetica-Oblique
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 9 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2815
+/Author (anonymous)
+/CreationDate (D\07220261229120951\05300\04700\047)
+/Creator (anonymous)
+/Keywords ()
+/ModDate (D\07220261229120951\05300\04700\047)
+/Producer (ReportLab PDF Library \055 \050opensource\051)
+/Subject (unspecified)
+/Title (untitled)
+/Trapped /False
 >>
-stream
-Gb!#^>BALh(4OT530.TCB[@JC:Fd*7aahVQATflkQUY^TZ)#sX,ho-Wa7&7.<sOS8$0*V(?(dLpcfI5qJ#?ie3r#Jl^Hhp?jhi_R%5]+'3G>:)Jj4k$s5qWdgA4R^L9BjBNoN1q":fP7!+3CTB=7,KpgA\Pl(E7=<4\SjEu``8]+0ku+g_I1BC?B#Y/gM8Do)GTrkG+SGRL\P)u^h[m[/@%Wu]B'E-BcRCqXV8C?_&KIUeC8RBuS1P3-iqeT-Y/3?uD_,E78M+\YqUP,7(GiB>.q/>IT*ik]+p9uK-;'*6N]F(:Ca:"$%L)lBX)>FVcs+m!6(63X5`)D2blOG>5;8.,)p[gO4oFPC]R_C0Na^?*h2VMsEIh2LW:>OQYC_fTki,Ph1Y1Gg4)ns(a>)Wh/CG)^u)&e`/u^lkgp#GrL6e(3'pR=9<rea,7758R2%/8&Gb?fm-0Bt@/E4HCO4kOOoU1DR-UL@fIK`[Qm=)UN63gn2O@qK&n%;1C-4ld*`tdl?TlVHOqgCE;qj0&\^?Q?RKKabOkcA'33<9l4eP%A*(`@i`;P5.jJKUBt&6U#Llf?XfBDR9-^orKQDul5\&HbCbn>3W</_!B_qO@#U:)N<3#)*9_GTQT6B??9tjWXB[<MT[/;nSE=Bf7-OcI'S;\bY/$P2APPTqA2p0c<'1L`4=U],m`c`V<8E5.eRQ^knUetoMRUMYR5%ItbaT?"-,C=q^p'=jj6R-_$:m][(,V_!!<ltQXu</Mj(q*U@`W`[do!3ks5`Tkd%='g[l<.LVOtk<n*Y7\+gu1SXnM@j?sDI9"cI=[NeJpAkO!k/\-j.<0s4?7huWgEB02E4-cR5r@\0fu@83`B>1\s*?<+!EQ?Y-&it_EL%n@=,(hR=nLLQ.QrmV0k1<c"8&B;KZi!J![=Ve2<P08^"<D&E&5UKkf!\)>nQuFsEJk2[YnMacKIiBipI3Hr-JLe`t]\k&6iCYYg<sErf2T^#N=MuUcN.dS6NHf&N"fICnIB"(&&h'si8?glW:'E:!"K9_MJKugmj5>H_)KBFpSN7gt%Hh[!OPfM4h[Fi5KYJ!eUM6J8L4'XtZ?8mL\+:Zq.lMnk%S-_?g_>*W\gXhVo68XT/OiqG@EKKp$@F+[A/aqc.iLRhkih251>jFO!png5Z:4^4_P5EZbB<NcbR[oS62d;GYPg1"]f2K34-V8R,;hZYL8Y<"&ZTT?d7U=K-YInTat'9D@n,mD)amPM4BP&V<_phOUFk;M<;rOBmg3kT,c@phI8SSQR'ifJ%oFMM>aI68k&V\Roj;W"R5A)[S*+;9)h&1[*F7N61dsE^&Q=?6(&QeqF,P=`:ELoIIY^Q5;Daji;&V<\M;*Q/S6mhrg@O5mq;p6-B>D4KA&%1cEf5Wdb.[kb=NHMFNp5BkMgZKp&M5]nM2CI([ts*V^A``W'r/?<gR[]B%8F$L7oUPP#(>7+"fnXuR:T^'?h248U=)-G-JF"Zf/gO&m9C>d>#()6+%s4P0BHDDi%1a]7EpL=KdD26-"\&,DG!Z][q>GIFj/l.F(tM7TfkcJ2_.]m$'hrn<i*Y\qFm'[Pf7QsJ9Y'^6005?XIPsq&Xjt8qE!T,^3/n`OQgNCZeE_$T8UiQ0K/`?G2;0]Gj,q!+TU6uBUG#i4KrN"0,/LV4=D%)+T'P9aF%=]"[]tt0PbdTG)d6WV-WDL4<ROY9(<fUp/#?,`E6ft*4m\bSlNrIV+$kP'!;eL)>6_Jj_!4i?+4<Ik4uUL,FcM;FDLDB!2B?g\9nf!R\oU96m>ls&SiRnR1'+>c<8@l#YU;_GOU=2g=8_5gP)j?6jqJp-rOE?WEcr*<[tO:c2MFb9O`+hB9MMBAUgqK6GJL#G=";*aWr2:QI2O#jZ=-V3Nke'Rbia@^8c$FS:)q*G-(Jh11A0k,HKa6?AR/j?O@Y.G?/=F(7"D$qdX_/&.NZ$Bm+70b/Lo'8V77K(0*0G]6u=nKs+jGJsHc98\W><PS<<,N2.!$Rl$a9^2E-*Jcu\Bl_7D"5)*jCcTX;[R;mgAI3,4Acc,.%fU:^4(".ck^\p_`QE;0@85I-fnff96gdA(CF,fmj-lA!D3_\(64;2@@F<b(k":!LV$HGPds"%:r\'SY;G#BGl085@\(kq7(;7+U&N8\mDaNCaCo?$9dj]NiGp/7pg*;sC6F]SNU4t!.f-XE5p.]jA@L349N0c$L8gdQ;;m>D'&AKq^8fs#pGM9dojC<iYeeb*!uBqF3h@4hraJ!NYnJ":3:Nj/^X*4'%D`4Wmo4r*sTBLl[Z!g[@O6+N?N,d&,S<qfYn=E>rh-oa)`eD0ZAHU\V8Km`P(k-ECXNcU_!/hS!"9dd#uH)p@7VFW%,JLXD,3Qt]`)srRr*hGo/8#n]o`Z"ao#K4=TSNe)&H_*I7]kKUGd@K\oNed;1r^mU1IHB3Z(T8?NWt!O0nha]C)<,Pt_j&E(-c3-0A8t`ekOo(]Ge[G%:b\9b$l@@Z[FV:7T<5ee`4PPgp\c.l)/]ou]\SL1btB$ZZhLR4S:hTZmb`J[n*$uu_I:Wh'7@Bjs,E@\rV)p6]Jcp1FtW>T:"O1+gqN):>.e%PPOFO3'?7_Q^7`Yn#V-U%TqKt#[NSYj7,0XiJ.CVCT8:6_F1QO\V3864/<8tHU)HMTMSc-#b8Nud(noM[@)?W);dQ1iQGCo"%[\U`k]H-DUuki.s5B[n5h#^GclVkn]:7d(#OmN/rb-Q*po[qEpCA*i*h'J(C%ADSYj2V8o+ol'(!H8V.KAo_KrRDi00nu1"$51Cg2*te/MH/=X(so3Dr%Y<j*V&LrWf.0mU#~>endstream
 endobj
 xref
 0 10
 0000000000 65535 f 
-0000000061 00000 n 
-0000000112 00000 n 
-0000000219 00000 n 
-0000000331 00000 n 
-0000000446 00000 n 
-0000000649 00000 n 
-0000000717 00000 n 
-0000000978 00000 n 
-0000001037 00000 n 
+0000000015 00000 n 
+0000000083 00000 n 
+0000000142 00000 n 
+0000000341 00000 n 
+0000009672 00000 n 
+0000009723 00000 n 
+0000009830 00000 n 
+0000009942 00000 n 
+0000010057 00000 n 
 trailer
 <<
-/ID 
-[<a6ba5495559bf728870a371a45d107a3><a6ba5495559bf728870a371a45d107a3>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 7 0 R
-/Root 6 0 R
 /Size 10
+/Root 1 0 R
+/Info 9 0 R
+/ID [ <a6ba5495559bf728870a371a45d107a3> <a6ba5495559bf728870a371a45d107a3> ]
 >>
 startxref
-3943
+10346
 %%EOF
